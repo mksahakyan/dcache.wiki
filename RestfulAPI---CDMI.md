@@ -45,11 +45,8 @@ GET /api/v1/qos-manegment/qos/
 | name  | String | List of available capabilities|
 
 #####  Error Response status
-###
-|name| Value | Description|
-|----------|:-------------|:------|
-| status | String |  "401" |
-| error  | String | "Permission denied" |
+### 
+
 
 ```
 {
@@ -57,6 +54,12 @@ GET /api/v1/qos-manegment/qos/
    "error"  : "Permission denied"
 }
 ```
+|name| Value | Description|
+|----------|:-------------|:------|
+| status | String |  "401" |
+| error  | String | "Permission denied" |
+
+
 
 
 |name| Value | Description|
