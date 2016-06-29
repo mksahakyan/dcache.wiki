@@ -203,7 +203,7 @@ GET /avi/v1/qos-managment/qos/{DISK|TAPE|DISK+TAPE}
 
 |name| Value | Description|
 |----------|:-------------|:------|
-| status | String |  "404" |
+| status | String |  "400" |
 | error  | String | "Not supported" |
 
 
@@ -212,7 +212,7 @@ GET /avi/v1/qos-managment/qos/{DISK|TAPE|DISK+TAPE}
 
 |name| Value | Description|
 |----------|:-------------|:------|
-| status | String |  "400" |
+| status | String |  "404" |
 | error  | String | "Bad Request" |
 
 * Internal Server Error
@@ -273,24 +273,18 @@ GET /avi/v1/qos-managment/namespace/{path}
 
 |name| Value | Description|
 |----------|:-------------|:------|
-| status | String |  "404" |
+| status | String |  "400" |
 | error  | String | "Not supported" |
 
 * The specific transition is not supported
 
 |name| Value | Description|
 |----------|:-------------|:------|
-| status | String |  "404" |
+| status | String |  "400" |
 | error  | String | "Not known" |
 
 * The path does not exist
 
-|name| Value | Description|
-|----------|:-------------|:------|
-| status | String |  "400" |
-| error  | String | "Bad Request" |
-
-or this version- ? 
 
 |name| Value | Description|
 |----------|:-------------|:------|
@@ -362,7 +356,7 @@ POST /avi/v1/qos-managment/namespace/{path}
 
 |name| Value | Description|
 |----------|:-------------|:------|
-| status | String |  "404" |
+| status | String |  "400" |
 | error  | String | "Not supported" |
 
 * The specific transition is not supported
@@ -374,12 +368,7 @@ POST /avi/v1/qos-managment/namespace/{path}
 
 * The path does not exist
 
-|name| Value | Description|
-|----------|:-------------|:------|
-| status | String |  "400" |
-| error  | String | "Bad Request" |
 
-or
 
 |name| Value | Description|
 |----------|:-------------|:------|
