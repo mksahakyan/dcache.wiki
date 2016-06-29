@@ -70,6 +70,10 @@ GET /api/v1/qos-manegment/qos/
 ###
 
 #####  Example
+
+curl -v  -u username:pass   http://localhost:3880/api/v1/qos-manegment/qos/
+
+
 ### 2. GET Capability
 ###
 
@@ -194,6 +198,11 @@ Internal Server Error
 
 ##### Example
 
+curl -v  -u username:pass   http://localhost:3880/api/v1/qos-manegment/qos/DISK
+
+or 
+
+curl -v  -u username:pass   http://localhost:3880/api/v1/qos-manegment/qos/TAPE
 
 ###  Get Current Status 
 
@@ -225,7 +234,7 @@ GET /avi/v1/qos-managment/namespace/{path}
 ###
 
 
-The user is not authorized to make this transition
+* The user is not authorized to make this transition
 
 |name| Value | Description|
 |----------|:-------------|:------|
@@ -233,7 +242,7 @@ The user is not authorized to make this transition
 | error  | String | "Permission denied" |
 
 
-The specified capabilities is not known/supported
+* The specified capabilities is not known/supported
 
 
 |name| Value | Description|
@@ -241,14 +250,14 @@ The specified capabilities is not known/supported
 | status | String |  "404" |
 | error  | String | "Not supported" |
 
-The specific transition is not supported
+* The specific transition is not supported
 
 |name| Value | Description|
 |----------|:-------------|:------|
 | status | String |  "404" |
 | error  | String | "Not known" |
 
-The path does not exist
+* The path does not exist
 
 |name| Value | Description|
 |----------|:-------------|:------|
@@ -262,7 +271,7 @@ or this version- ?
 | status | String |  "404" |
 | error  | String | "Not Found" |
 
-Internal Server Error
+* Internal Server Error
 
 |name| Value | Description|
 |----------|:-------------|:------|
@@ -314,7 +323,7 @@ POST /avi/v1/qos-managment/namespace/{path}
 ###
 
 
-The user is not authorized to make this transition
+* The user is not authorized to make this transition
 
 |name| Value | Description|
 |----------|:-------------|:------|
@@ -322,7 +331,7 @@ The user is not authorized to make this transition
 | error  | String | "Permission denied" |
 
 
-The capabilities is not known/supported
+* The capabilities is not known/supported
 
 
 |name| Value | Description|
@@ -330,14 +339,14 @@ The capabilities is not known/supported
 | status | String |  "404" |
 | error  | String | "Not supported" |
 
-The specific transition is not supported
+* The specific transition is not supported
 
 |name| Value | Description|
 |----------|:-------------|:------|
 | status | String |  "501" |
 | error  | String | "Not Implemented" |
 
-The path does not exist
+* The path does not exist
 
 |name| Value | Description|
 |----------|:-------------|:------|
@@ -351,7 +360,7 @@ or
 | status | String |  "404" |
 | error  | String | "Not Found" |
 
-Internal Server Error
+* Internal Server Error
 
 |name| Value | Description|
 |----------|:-------------|:------|
