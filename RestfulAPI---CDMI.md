@@ -81,6 +81,15 @@ Query data for a specific capability.
 A capabilities is described by the mean of structures listed in the following table.
 
 
+|Response | Type |Description | Requirement|
+|----------|:-------------|:------|:------|
+| status | String |  HTTP exception number, for example"200" OK | Mandatory  |
+| message | String |  Text describing weather the call was successful  | Optional |
+| error | String |  Text describing the reason of exception or error  | Optional |
+| BackendCapability |JSON Object | Data describing specific capability.|Optional |
+
+
+
 |BackendCapability| Type |Description | Requirement|
 |----------|:-------------|:------|:------|
 | name | String |  This structure describes the name of a capability. For example storage requirements such as flexible allocation of DISK or TAPE, or both DISK + TAPE storage space. | |
