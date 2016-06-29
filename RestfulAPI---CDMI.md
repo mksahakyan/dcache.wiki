@@ -153,6 +153,15 @@ GET /avi/v1/qos-managment/qos/{DISK|TAPE|DISK+TAPE}
   
 }
 ```
+
+
+
+|BackendCapability| Type |Description |Requirement|
+|----------|:-------------|:------|:------|
+| name | String |  This structure describes the name of a capability. For example storage requirements such as flexible allocation of DISK or TAPE, or both DISK + TAPE storage space. | |
+| metadata |JSON Object | Data describing specific capability, for example latency, bandwidth etc.||
+| targets | Array | Indicates possible transition status, for example object stored on TAPE could be stored as well on the DISK.   ||
+
 ##### Response status
 ###
 |name|  |Description |
