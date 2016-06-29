@@ -164,7 +164,7 @@ GET /avi/v1/qos-managment/qos/{DISK|TAPE|DISK+TAPE}
 ###
 
 
-The user is not authorized to make this transition.
+* The user is not authorized to make this transition.
 
 |name| Value | Description|
 |----------|:-------------|:------|
@@ -172,7 +172,7 @@ The user is not authorized to make this transition.
 | error  | String | "Permission denied" |
 
 
-The capabilities is not known or supported.
+* The capabilities is not known or supported.
 
 
 |name| Value | Description|
@@ -181,7 +181,7 @@ The capabilities is not known or supported.
 | error  | String | "Not supported" |
 
 
-The path does not exist.
+* The path does not exist.
 
 
 |name| Value | Description|
@@ -189,7 +189,7 @@ The path does not exist.
 | status | String |  "400" |
 | error  | String | "Bad Request" |
 
-Internal Server Error
+* Internal Server Error
 
 |name| Value | Description|
 |----------|:-------------|:------|
