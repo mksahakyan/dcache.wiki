@@ -80,7 +80,7 @@ A capabilities is described by the mean of structures listed in the following ta
 |BackendCapability| Type |Description |
 |----------|:-------------|:------|
 | name | String |  This structure describes the name of a capability. For example storage requirements such as flexible allocation of DISK or TAPE, or both DISK + TAPE storage space. |
-| metadata |JSON Object | Data describing capability, for example latency, bandwidth etc.|
+| metadata |JSON Object | Data describing specific capability, for example latency, bandwidth etc.|
 | targets | Array | Indicates possible transition status, for example object stored on TAPE could be stored as well on the DISK.   |
 
 
