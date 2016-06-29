@@ -50,6 +50,23 @@ GET /api/v1/qos-manegment/qos/
 |----------|:-------------|:------|
 | status | String |  "401" |
 | error  | String | "Permission denied" |
+
+```
+{
+   "status" : "401",
+   "error"  : "Permission denied"
+}
+```
+
+
+|name| Value | Description|
+|----------|:-------------|:------|
+| status | String |  "500" |
+| error  | String | "Internal server error" |
+
+
+
+
 ###
 
 #####  Example
