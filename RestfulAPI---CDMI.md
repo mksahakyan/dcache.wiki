@@ -80,6 +80,8 @@ curl -v  -u username:pass   http://localhost:3880/api/v1/qos-manegment/qos/
 Query data for a specific capability.
 A capabilities is described by the mean of structures listed in the following table.
 
+###### Response Object
+######
 
 |Response | Type |Description | Requirement|
 |----------|:-------------|:------|:------|
@@ -88,7 +90,8 @@ A capabilities is described by the mean of structures listed in the following ta
 | error | String |  Text describing the reason of exception or error  | Optional |
 | BackendCapability |JSON Object | Data describing specific capability.|Optional |
 
-
+###### BackendCapability Object
+######
 
 |BackendCapability| Type |Description | Requirement|
 |----------|:-------------|:------|:------|
@@ -96,6 +99,9 @@ A capabilities is described by the mean of structures listed in the following ta
 | name | String |  This structure describes the name of a capability. For example storage requirements such as flexible allocation of DISK or TAPE, or both DISK + TAPE storage space. | |
 | metadata |JSON Object | Data describing specific capability, for example latency, bandwidth etc.| |
 | targets | Array | Indicates possible transition status, for example object stored on TAPE could be stored as well on the DISK.   | |
+
+###### Metadata Object
+######
 
 |metadata | Type |Description |Requirement|
 |----------|:-------------|:------|:------|
