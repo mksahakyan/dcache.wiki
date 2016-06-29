@@ -38,11 +38,11 @@ GET /api/v1/qos-manegment/qos/
 
 #####   Response status
 ###
-|name| Value |Description |
-|----------|:-------------|:------|
-| status | String |  "200" |
-| message  | String | "successful" |
-| name  | String | List of available capabilities|
+|name| Value |Description | Requirement |
+|----------|:-------------|:------|:------|
+| status | String |  "200" |Mandatory |
+| message  | String | "successful" |Mandatory|
+| name  | String | List of available capabilities|Optional|
 
 #####  Error Response status
 ### 
