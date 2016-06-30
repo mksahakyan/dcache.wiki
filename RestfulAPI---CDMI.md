@@ -95,7 +95,7 @@ The following shows error response:
 
 ```
 
-### 2. GET specific qos. 
+### 2. GET data for specific qos. 
 ###
 
 Query data for a specific qos.
