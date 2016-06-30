@@ -42,7 +42,7 @@ GET /api/v1/qos-manegment/qos/
 
 |name| Value | Description|
 |----------|:-------------|:------|
-| status | String |  "401" |
+| status | String |  "200" |
 | error  | String | "successful" |
 
 #####  Error Response 
