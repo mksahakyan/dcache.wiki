@@ -99,7 +99,7 @@ A qos is described by the mean of structures listed in the following table.
 ###### Response Object
 ######
 
-|Response | Type |Description | Requirement|
+|Name | Type |Description | Requirement|
 |----------|:-------------|:------|:------|
 | status | String |  HTTP exception number, for example"200" OK | Mandatory  |
 | message | String |  Text describing weather the call was successful  | Optional |
@@ -121,7 +121,7 @@ A qos is described by the mean of structures listed in the following table.
 |metadata | Type |Description |Requirement|
 |----------|:-------------|:------|:------|
 | latency | String | Contains the provided maximum time to first byte (in milliseconds) | Optional|
-| bandwith |String |Bandwidth is the maximum amount of data that can travel through a 'channel'|Optional |
+| bandwidth |String |The maximum amount of data that can travel through a 'channel'|Optional |
 
 
 
@@ -131,6 +131,7 @@ A qos is described by the mean of structures listed in the following table.
 The user must have granted access. ????
 
 #####  Response headers
+......
 
 ##### HTTP request
 ##### 
@@ -139,6 +140,10 @@ The user must have granted access. ????
 GET /avi/v1/qos-managment/qos/{DISK|TAPE|DISK+TAPE}
 ```
 
+
+```
+GET /avi/v1/qos-managment/qos/DISK
+```
 ##### Response message body
 
 
@@ -160,6 +165,13 @@ GET /avi/v1/qos-managment/qos/{DISK|TAPE|DISK+TAPE}
   ```
 ###### "TAPE"
 #### 
+
+
+```
+GET /avi/v1/qos-managment/qos/TAPE
+```
+##### Response message body
+
   ```
   {
     "status" : "200",
@@ -174,8 +186,19 @@ GET /avi/v1/qos-managment/qos/{DISK|TAPE|DISK+TAPE}
   }
   
   ```
+
+
+
 ###### "DISK + TAPE"
 #### 
+
+
+
+```
+GET /avi/v1/qos-managment/qos/DISK+TAPE
+```
+##### Response message body
+
   ```
   {
     "status" : "200",
