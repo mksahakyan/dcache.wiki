@@ -27,23 +27,23 @@ GET /api/v1/qos-manegment/qos/
 ....
 
 #####  Response message body
-####  
-```
-{
-   "status" : "200",
-   "message" : "successful",
-   "name" : ["DISK", "TAPE", "DISK + TAPE"]
-}
-```
+#### 
 
-
-#####   Response status
-###
 |name| Value |Description | Requirement |
 |----------|:-------------|:------|:------|
 | status | String |  "200" |Mandatory |
 | message  | String | "successful" |Mandatory|
 | name  | String | List of available capabilities|Optional|
+
+
+
+#####   Response status
+###
+
+|name| Value | Description|
+|----------|:-------------|:------|
+| status | String |  "401" |
+| error  | String | "successful" |
 
 #####  Error Response status
 ### 
@@ -54,6 +54,8 @@ GET /api/v1/qos-manegment/qos/
    "status" : "401",
    "error"  : "Permission denied"
 }
+
+
 ```
 |name| Value | Description|
 |----------|:-------------|:------|
