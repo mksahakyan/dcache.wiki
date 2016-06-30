@@ -67,7 +67,7 @@ GET /api/v1/qos-manegment/qos/
 }
 ```
 
-| error  | String | "Internal server error" |
+
 
 
 ###
@@ -290,7 +290,7 @@ Content-Type: application/json
 
 |name| Value | Description|
 |----------|:-------------|:------|
-| status | String |  "400" |The following shows successful response:
+| status | String |  "400" |
 | error  | String | "Not supported" |
 
 
