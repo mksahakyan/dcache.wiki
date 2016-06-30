@@ -171,7 +171,7 @@ Content-Type: application/json
 | fileType  | String | object's type |Optional|
 | creationTime  | String | Object creation |Optional|
 | size  | String | Object size|Optional|
-|children| JSON Object containing list of the children files of the folder  | Optional|
+|children| JSON Object|JSON Object containing list of the children files of the folder  | Optional|
 
 
 #####  Error Response 
