@@ -411,11 +411,11 @@ where qos is transition status from one qos to another.
 list of possible transition states are given in the following table.
 
 
-|qos| current state  | transtion|
+|qos| current state  | transition|
 |----------|:-------------|:------|
-| DISK | String |  "500" |
-| error  | String | "internal Server Error" |
-
+| DISK | DISK |  " |
+| TAPE  | String | "internal Server Error" |
+| DISK + TAPE  | String | "internal Server Error" |
 
 ###  Response status
 ```
