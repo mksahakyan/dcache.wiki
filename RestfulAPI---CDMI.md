@@ -59,6 +59,14 @@ GET /api/v1/qos-manegment/qos/
 |name| Value | Description|
 |----------|:-------------|:------|
 | status | String |  "500" |
+
+```
+{
+"status" : "200"
+"message" : "Transition was successful"
+}
+```
+
 | error  | String | "Internal server error" |
 
 
@@ -396,7 +404,7 @@ The user must have granted read access to the specified item. ????
 #####  HTTP request
 
 ```
-POST /avi/v1/qos-managment/namespace/{path}
+POST /api/v1/qos-managment/namespace/{path}
 ```
 
 #####  Request Body
@@ -416,9 +424,9 @@ List of possible transition states are given in the following table.
 | DISK  | TAPE | DISK + TAPE |
 | TAPE  | DISK + TAPE | TAPE |
 
-###  Response message body
+#####  Response message body
 
-###  Response 
+
 |name|  |Description |
 |----------|:-------------|:------|
 | status | String |  "200" |
@@ -471,10 +479,19 @@ List of possible transition states are given in the following table.
 
 #####  Example
 
-
-
+```
+ 
+POST  /api/v1/qos-managment/namespace/{path}/  HTTP/1.1
+Accept: application/json
+Content-Type: application/json
 
 ```
+
+```
+
+HTTP/1.1 200 OK
+Content-Type: application/json
+
 {
 "status" : "200"
 "message" : "Transition was successful"
