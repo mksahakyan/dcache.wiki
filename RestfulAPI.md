@@ -2,7 +2,7 @@
 | Common task    |      HTTP method (by path)      |  Status |
 |----------|:-------------|:------:|
 | Get metadata for a folder | GET /avi/v1/namespace/{path} | Implemented|
-| Get metadata for a folder including children children | GET /avi/v1/namespace/{path}/?children=true | Implemented|
+| Get metadata for a folder including  children | GET /avi/v1/namespace/{path}/?children=true | Implemented|
 | Query locality of file | GET /avi/v1/namespace/{path}/?locality=true | Implemented|
 | Move a file | Move file/folder to another directory | Implemented|
 | Create a folder | POST /api/v1/namespace/{parent-path}/ | - |
