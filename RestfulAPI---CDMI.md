@@ -75,7 +75,19 @@ GET /api/v1/qos-manegment/qos/
 
 #####  Example
 
-curl -v  -u username:pass   http://localhost:3880/api/v1/qos-manegment/qos/
+GET api/v1/qos-manegment/qos/ HTTP/1.1
+
+The following shows response:
+
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+
+{
+   "status" : "200",
+   "message" : "successful",
+   "name" : ["DISK", "TAPE", "DISK + TAPE"]
+}
 
 
 ### 2. GET Capability
