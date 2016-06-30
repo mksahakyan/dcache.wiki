@@ -22,6 +22,11 @@ Get the  list of available qos  corresponding to some specific quality of servic
 ```
 GET /api/v1/qos-manegment/qos/
 ```
+#####  Request headers
+####  
+....
+
+
 #####  Response headers
 ####  
 ....
@@ -107,8 +112,7 @@ A qos is described by the mean of structures listed in the following table.
 
 The user must have granted access. ????
 
-#####  Response headers
-......
+
 
 ##### HTTP request
 ##### 
@@ -116,7 +120,14 @@ The user must have granted access. ????
 ```
 GET /api/v1/qos-managment/qos/{DISK|TAPE|DISK+TAPE}
 ```
+#####  Request headers
+####  
+....
 
+
+#####  Response headers
+####  
+....
 ###### Response Object
 ######
 
@@ -309,6 +320,15 @@ The user must have granted read access to the specified item. ????
 GET /avi/v1/qos-managment/namespace/{path}
 ```
 
+#####  Request headers
+####  
+....
+
+
+#####  Response headers
+####  
+....
+
 ##### Response message body
 
 Response body returns JSON object described by the following structures.
@@ -403,6 +423,16 @@ The user must have granted read access to the specified item. ????
 ```
 POST /api/v1/qos-managment/namespace/{path}
 ```
+#####  Request headers
+####  
+
+Accept: application/json
+Content-Type: application/json
+
+
+#####  Response headers
+####  
+....
 
 #####  Request message body
 ```
