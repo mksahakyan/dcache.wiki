@@ -45,9 +45,10 @@ GET /api/v1/qos-manegment/qos/
 | status | String |  "401" |
 | error  | String | "successful" |
 
-#####  Error Response status
-### 
+#####  Error Response 
+###
 
+* The user is not authenticated
 
 |name| Value | Description|
 |----------|:-------------|:------|
@@ -55,17 +56,46 @@ GET /api/v1/qos-manegment/qos/
 | error  | String | "Permission denied" |
 
 
+* The user is not authorized 
+
+|name| Value | Description|
+|----------|:-------------|:------|
+| status | String |  "401" |
+| error  | String | "Permission denied" |
+
+
+* The capabilities is not known/supported
+
+
+|name| Value | Description|
+|----------|:-------------|:------|
+| status | String |  "400" |
+| error  | String | "Not supported" |
+
+* The specific transition is not supported
+
+|name| Value | Description|
+|----------|:-------------|:------|
+| status | String |  "501" |
+| error  | String | "Not Implemented" |
+
+* The path does not exist
+
+
+
+|name| Value | Description|
+|----------|:-------------|:------|
+| status | String |  "404" |
+| error  | String | "Not Found" |
+
+* Internal Server Error
 
 |name| Value | Description|
 |----------|:-------------|:------|
 | status | String |  "500" |
+| error  | String | "internal Server Error" |
 
-```
-{
-"status" : "200"
-"message" : "Transition was successful"
-}
-```
+
 
 
 
@@ -153,6 +183,9 @@ GET /api/v1/qos-managment/qos/{DISK|TAPE|DISK+TAPE}
 
 |name| Value | Description|
 |----------|:---
+
+
+
 ###### Provided values of  metadata items.
 ######
 
