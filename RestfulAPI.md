@@ -120,7 +120,7 @@ The following shows successful response:
 ```
 
 
-###  Get metadata for a folder including children children
+###  Get metadata for a folder including children
 
 Query metadata for the specified folder's children
 
@@ -139,7 +139,7 @@ GET /avi/v1/namespace/{path}/?children=true
 ```
 ####
 
-Please note that the children query parametr value should be set to true:
+Please note that the children query parameter value should be set to true:
 
 ####
 
@@ -167,7 +167,7 @@ Content-Type: application/json
 | fileType  | String | object's type |Optional|
 | creationTime  | String | Object creation |Optional|
 | size  | String | Object size|Optional|
-|children| JSON Object | Optional|
+|children| JSON Object containing list of metada  | Optional|
 
 
 #####  Error Response 
