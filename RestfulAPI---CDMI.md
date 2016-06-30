@@ -49,14 +49,6 @@ GET /api/v1/qos-manegment/qos/
 ### 
 
 
-```
-{
-   "status" : "401",
-   "error"  : "Permission denied"
-}
-
-
-```
 |name| Value | Description|
 |----------|:-------------|:------|
 | status | String |  "401" |
@@ -79,7 +71,7 @@ GET /api/v1/qos-manegment/qos/
 ```
 GET api/v1/qos-manegment/qos/   HTTP/1.1
 ```
-The following shows response:
+The following shows successful response:
 ```
 HTTP/1.1 200 OK
 Content-Type: application/json
@@ -90,6 +82,17 @@ Content-Type: application/json
    "message" : "successful",
    "name" : ["DISK", "TAPE", "DISK + TAPE"]
 }
+```
+
+The following shows error response:
+
+```
+{
+   "status" : "401",
+   "error"  : "Permission denied"
+}
+
+
 ```
 
 ### 2. GET specific qos. 
