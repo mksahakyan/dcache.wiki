@@ -408,14 +408,13 @@ POST /avi/v1/qos-managment/namespace/{path}
 
 where qos is transition status from one qos to another.
 
-list of possible transition states are given in the following table.
+List of possible transition states are given in the following table.
 
 
 |qos| current state  | transition|
 |----------|:-------------|:------|
-| DISK | DISK |  " |
 | TAPE  | String | "internal Server Error" |
-| DISK + TAPE  | String | "internal Server Error" |
+| TAPE  | DISK + TAPE | TAPE |
 
 ###  Response status
 ```
