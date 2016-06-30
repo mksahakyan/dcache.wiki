@@ -2,7 +2,7 @@
 | Common task    |      HTTP method (by path)      |  Status |
 |----------|:-------------|:------:|
 | Get metadata for a folder | GET /avi/v1/namespace/{path} | Implemented|
-| Get metadata for a folder's children | GET /avi/v1/namespace/{path}/?children=true | Implemented|
+| Get metadata for a folder including children children | GET /avi/v1/namespace/{path}/?children=true | Implemented|
 | Query locality of file | GET /avi/v1/namespace/{path}/?locality=true | Implemented|
 | Move a file | Move file/folder to another directory | Implemented|
 | Create a folder | POST /api/v1/namespace/{parent-path}/ | - |
@@ -90,6 +90,125 @@ Content-Type: application/json
 
 
 Here are examples of how to get the metadata of a folder/file.
+
+```
+
+1. GET /api/vi/namespace/public/ HTTP/1.1
+
+```
+The following shows successful response:
+
+```
+< HTTP/1.1 200 OK
+< Date: Mon, 27 Jun 2016 13:24:38 GMT
+* Server dCache/2.17.0-SNAPSHOT is not blacklisted
+< Server: dCache/2.17.0-SNAPSHOT
+< Content-Type: application/json
+< Access-Control-Allow-Origin: *
+< Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+< Access-Control-Allow-Headers: Content-Type, Authorization
+< Vary: Accept-Encoding
+< Content-Length: 101
+< 
+{
+  "mtime" : 1466677540191,
+  "fileType" : "DIR",
+  "creationTime" : 1466677540191,
+  "size" : 512
+}
+
+```
+
+
+###  Get metadata for a folder including children children
+
+Query metadata for the specified folder's children
+
+
+##### Prerequisites
+
+The user must have granted read access to the specified item.
+
+
+##### HTTP request
+
+```
+
+GET /avi/v1/namespace/{path}/?children=true
+
+```
+####
+
+Please note that the children query parametr value should be set to true:
+
+####
+
+| QueryParam    |     Value     |  Description |
+|----------|:-------------|:------|
+| children | boolean | When set to true supplies the contents of the folder. Set to false by default. |
+
+#####  Request headers
+####  
+....
+
+
+
+#####  Response headers
+####  
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+#####  Response message body
+#### 
+
+|name| Value |Description | Requirement |
+|----------|:-------------|:------|:------|
+| mtime  | String | Object modification |Optional|
+| fileType  | String | object's type |Optional|
+| creationTime  | String | Object creation |Optional|
+| size  | String | Object size|Optional|
+|children| JSON Object | Optional|
+
+
+#####  Error Response 
+###
+
+
+* The user is not authorized 
+
+|name| Value | Description|
+|----------|:-------------|:------|
+| status | String |  "401" |
+| error  | String | "Permission denied" |
+
+
+* Syntax error in the path
+
+|name| Value | Description|
+|----------|:-------------|:------|
+| status | String |  "400" |
+| error  | String | "Bad request" |
+
+* The path does not exist
+
+|name| Value | Description|
+|----------|:-------------|:------|
+| status | String |  "404" |
+| error  | String | "Not Found" |
+
+* Internal Server Error
+
+|name| Value | Description|
+|----------|:-------------|:------|
+| status | String |  "500" |
+| error  | String | "internal Server Error" |
+
+
+
+##### Example
+
+
+Here are examples of how to get the metadata for the children of  a folder.
 
 ```
 
