@@ -27,6 +27,13 @@ The user must have granted read access to the specified item.
 GET /avi/v1/namespace/{path}/
 
 ```
+* QueryParametrs
+
+| Name    |     Value     |  Description |
+|----------|:-------------|:------|
+| children | boolean | When set to true supplies the contents of the folder. Set to false by default. |
+| locality | boolean | When set to true returns locality of file (ONLINE/NEARLINE/ONlINE + NEARLINE). |
+
 
 #####  Request headers
 ####  
@@ -125,15 +132,10 @@ The following shows successful response:
 
 ###  Get metadata for a folder including children
 
-Query metadata for the specified folder's children
+Query metadata for the specified folder's children.
 
 
-##### Prerequisites
 
-The user must have granted read access to the specified item.
-
-
-##### HTTP request
 
 
 
@@ -146,11 +148,6 @@ The user must have granted read access to the specified item.
 4. GET /api/vi/namespace/public/?locality=true
 
 
-
-| Name    |     Value     |  Description |
-|----------|:-------------|:------|
-| children | boolean | When set to true supplies the contents of the folder. Set to false by default. |
-| locality | boolean | When set to true returns locality of file (ONLINE/NEARLINE/ONlINE + NEARLINE). |
 
 
 
