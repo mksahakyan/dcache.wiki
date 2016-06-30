@@ -1,18 +1,16 @@
 
-
-
-
 | Common task    |      HTTP method (by path)      |  Status |
 |----------|:-------------|:------:|
 | Get metadata for a folder | GET /avi/v1/namespace/{path} | Implemented|
-| List the children of a folder | GET /avi/v1/namespace/{path}/?children=true | Implemented |
-| Move a file |  | Implemented|
-| Create a folder | POST /api/v1/namespace/{parent-path}/ | |
+| Get metadata for a folder's children | GET /avi/v1/namespace/{path}/?children=true | Implemented|
+| Query locality of file | GET /avi/v1/namespace/{path}/?locality=true | Implemented|
+| Move a file | Move file/folder to another directory | Implemented|
+| Create a folder | POST /api/v1/namespace/{parent-path}/ | - |
 
 Status: Implemented, Test, Production
 
 
-# Get metadata for a folder/file
+###  Get metadata for a folder/file
 
 Get metadata for a folder/file on dCache by path.
 
@@ -28,9 +26,22 @@ The user must have granted read access to the specified item.
 
 GET /avi/v1/namespace/{path}/
 
-GET /avi/v1/namespace/{path}/?children=true
-
 ```
+
+#####  Response headers
+####  
+....
+
+#####  Response headers
+
+#####  Response message body
+#### 
+
+|name| Value |Description | Requirement |
+|----------|:-------------|:------|:------|
+| status | String |  "200" |Mandatory |
+| message  | String | "successful" |Mandatory|
+| name  | String | List of available capabilities|Optional|
 
 
 ### Example
