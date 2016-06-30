@@ -5,7 +5,7 @@
 |Get list of Quality of Services  | GET /api/v1/qos-manegment/qos | |
 |Get  of  Quality of Service |  GET /api/v1/qos-manegment/{name} | |
 |Get Current Status   | GET /api/v1/qos-manegment/namespace/{path} | |
-|Update CDMI Object   | POST /api/v1/qos-manegment/namespace/{path} | |
+|Update qos for the specified Object   | POST /api/v1/qos-manegment/namespace/{path} | |
 
 Status: Implemented, Test, Production
 
