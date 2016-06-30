@@ -2,7 +2,8 @@
 
 | Common task    |      HTTP method (by path)      |  Status |
 |----------|:-------------|:------:|
-|Get list of Quality of Services  | GET /api/v1/qos-manegment/qos | |
+|Get list of Quality of Services  | GET /api/v1/qos-manegment/qos/File | |
+|Get list of Quality of Services  | GET /api/v1/qos-manegment/qos/Dir | |
 |Get  of  Quality of Service |  GET /api/v1/qos-manegment/{name} | |
 |Get Current qos Status   | GET /api/v1/qos-manegment/namespace/{path} | |
 |Update qos for the specified Object   | POST /api/v1/qos-manegment/namespace/{path} | |
