@@ -139,7 +139,20 @@ GET /api/v1/qos-managment/qos/{DISK|TAPE|DISK+TAPE}
 | name | String |  This structure describes the name of a capability. For example storage requirements such as flexible allocation of DISK or TAPE, or both DISK + TAPE storage space. |Optional |
 | metadata |JSON Object | Data describing specific qos, for example latency, bandwidth etc.| ???|
 | targets | Array | Indicates possible transition status, for example object stored on TAPE could be stored as well on the DISK.   | Optional|
+#####   Response status
+###
 
+|name| Value | Description|
+|----------|:-------------|:------|
+| status | String |  "401" |
+| error  | String | "successful" |
+
+#####  Error Response status
+### 
+
+
+|name| Value | Description|
+|----------|:---
 ###### Provided values of  metadata items.
 ######
 
@@ -445,7 +458,7 @@ List of possible transition states are given in the following table.
 | error  | String | "Permission denied" |
 
 
-* The capabilities is not known/supported
+* The qos is not known/supported
 
 
 |name| Value | Description|
