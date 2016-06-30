@@ -28,11 +28,16 @@ GET /avi/v1/namespace/{path}/
 
 ```
 
-#####  Response headers
+#####  Request headers
 ####  
 ....
 
 
+
+#####  Response headers
+####  
+HTTP/1.1 200 OK
+Content-Type: application/json
 
 #####  Response message body
 #### 
