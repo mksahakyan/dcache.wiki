@@ -147,7 +147,7 @@ Get data for qos "DISK".
 ```
 GET /api/v1/qos-managment/qos/DISK HTTP/1.1
 ```
-##### Response message body
+ Response message body
 
 
 ###### 
@@ -181,7 +181,7 @@ GET /api/v1/qos-managment/qos/TAPE HTTP/1.1
 
 ```
 
-##### Response message body
+ Response message body
 
   ```
 
@@ -213,7 +213,7 @@ Get data for qos "DISK + TAPE".
 GET /api/v1/qos-managment/qos/DISK+TAPE  HTTP/1.1
 ```
 
-##### Response message body
+ Response message body
 
   ```
 
