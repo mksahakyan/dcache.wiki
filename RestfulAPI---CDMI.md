@@ -102,13 +102,13 @@ A capabilities is described by the mean of structures listed in the following ta
 | metadata |JSON Object | Data describing specific capability, for example latency, bandwidth etc.| ???|
 | targets | Array | Indicates possible transition status, for example object stored on TAPE could be stored as well on the DISK.   | Optional|
 
-###### Metadata Object
+###### Provided values of  metadata items
 ######
 
 |metadata | Type |Description |Requirement|
 |----------|:-------------|:------|:------|
-| latency | String |  | |
-| bandwith |String |||
+| latency | String |  | Optional|
+| bandwith |String ||Optional |
 
 
 
