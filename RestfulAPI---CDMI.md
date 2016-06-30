@@ -121,7 +121,7 @@ A qos is described by the mean of structures listed in the following table.
 |metadata | Type |Description |Requirement|
 |----------|:-------------|:------|:------|
 | latency | String | Contains the provided maximum time to first byte (in milliseconds) | Optional|
-| bandwith |String ||Optional |
+| bandwith |String |Bandwidth is the maximum amount of data that can travel through a 'channel'|Optional |
 
 
 
