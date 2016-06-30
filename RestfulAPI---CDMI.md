@@ -9,8 +9,8 @@
 
 Status: Implemented, Test, Production
 
-###  1. Get list of Capabilities
-Get the  list of available capabilities corresponding to some specific quality of services supported by dCache back-end. For example, storage requirements such as flexible allocation of disk or tape storage space.
+###  1. Get list of Quality of Services (qos)
+Get the  list of available qos  corresponding to some specific quality of services supported by dCache back-end. For example, storage requirements such as flexible allocation of disk or tape storage space.
 
 #####  Prerequisites
 
@@ -25,6 +25,7 @@ GET /api/v1/qos-manegment/qos/
 #####  Response headers
 ####  
 ....
+
 #####  Response message body
 ####  
 ```
@@ -80,7 +81,7 @@ curl -v  -u username:pass   http://localhost:3880/api/v1/qos-manegment/qos/
 ### 2. GET Capability
 ###
 
-Query data for a specific capability.
+Query data for a specific qos.
 A capabilities is described by the mean of structures listed in the following table.
 
 ###### Response Object
