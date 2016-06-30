@@ -9,7 +9,7 @@
 
 Status: Implemented, Test, Production
 
-###  1. Get list of Quality of Services (qos)
+###  1. Get list of Quality of Services (qos).
 Get the  list of available qos  corresponding to some specific quality of services supported by dCache back-end. For example, storage requirements such as flexible allocation of disk or tape storage space.
 
 #####  Prerequisites
@@ -90,11 +90,11 @@ Content-Type: application/json
 }
 ```
 
-### 2. GET Capability
+### 2. GET specific qos. 
 ###
 
 Query data for a specific qos.
-A capabilities is described by the mean of structures listed in the following table.
+A qos is described by the mean of structures listed in the following table.
 
 ###### Response Object
 ######
