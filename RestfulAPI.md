@@ -4,7 +4,7 @@
 | Get metadata for a folder | GET /avi/v1/namespace/{path} | Implemented|
 | Get metadata for a folder including  children | GET /avi/v1/namespace/{path}/?children=true | Implemented|
 | Query locality of file | GET /avi/v1/namespace/{path}/?locality=true | Implemented|
-| Move a file | Move file/folder to another directory | Implemented|
+| Move a file | POST /avi/v1/filemanipulation/{path} | Implemented|
 | Create a folder | POST /api/v1/namespace/{parent-path}/ | - |
 
 Status: Implemented, Test, Production
