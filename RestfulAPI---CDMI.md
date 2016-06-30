@@ -299,14 +299,38 @@ GET /avi/v1/qos-managment/namespace/{path}
 
 ##### Response message body
 
+Response body returns JSON object described by the following structures.
+
+|name| Value |Description | Requirement |
+|----------|:-------------|:------|:------|
+| status | String |  "200" |Mandatory |
+| message  | String | "successful" |Mandatory|
+| status  | String | |Mandatory --???|
+
+Example 
+
+ 
 ```
+GET /api/v1/qos-managment/qos/myFolder/myFile/  HTTP/1.1
+```
+
+##### Response message body
+
+  ```
+
+HTTP/1.1 200 OK
+Content-Type: application/json
+
 {
 "status" : "200",
 "message" : "successful",
 "status" : "TAPE"
 
 }
+  
 ```
+
+
 
 
 ##### Error Response status
