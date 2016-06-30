@@ -46,14 +46,6 @@ GET /avi/v1/namespace/{path}/
 
 
 
-#####  Response message body
-
-
-|name|  |Description |
-|----------|:-------------|:------|
-| status | String |  "200" |
-| message  | String | "successful" |
-
 
 #####  Error Response 
 ###
