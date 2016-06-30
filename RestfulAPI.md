@@ -36,9 +36,11 @@ GET /avi/v1/namespace/{path}/
 
 #####  Response headers
 ####  
+
+```
 HTTP/1.1 200 OK
 Content-Type: application/json
-
+```
 #####  Response message body
 #### 
 
@@ -155,8 +157,10 @@ Please note that the children query parameter value should be set to true:
 
 #####  Response headers
 ####  
+```
 HTTP/1.1 200 OK
 Content-Type: application/json
+```
 
 #####  Response message body
 #### 
@@ -167,7 +171,7 @@ Content-Type: application/json
 | fileType  | String | object's type |Optional|
 | creationTime  | String | Object creation |Optional|
 | size  | String | Object size|Optional|
-|children| JSON Object containing list of metada  | Optional|
+|children| JSON Object containing list of the children files of the folder  | Optional|
 
 
 #####  Error Response 
