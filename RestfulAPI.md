@@ -48,13 +48,6 @@ GET /avi/v1/namespace/{path}/
 #####  Error Response 
 ###
 
-* The user is not authenticated
-
-|name| Value | Description|
-|----------|:-------------|:------|
-| status | String |  "401" |
-| error  | String | "Permission denied" |
-
 
 * The user is not authorized 
 
@@ -64,23 +57,14 @@ GET /avi/v1/namespace/{path}/
 | error  | String | "Permission denied" |
 
 
-* The capabilities is not known/supported
-
+* Syntax error in the path
 
 |name| Value | Description|
 |----------|:-------------|:------|
 | status | String |  "400" |
-| error  | String | "Not supported" |
-
-* The specific transition is not supported
-
-|name| Value | Description|
-|----------|:-------------|:------|
-| status | String |  "501" |
-| error  | String | "Not Implemented" |
+| error  | String | "Bad request" |
 
 * The path does not exist
-
 
 
 |name| Value | Description|
@@ -101,6 +85,35 @@ GET /avi/v1/namespace/{path}/
 
 
 Here are examples of how to get the metadata of a folder/file.
+
+```
+
+1. GET /api/vi/namespace/public/ HTTP/1.1
+
+```
+The following shows successful response:
+
+```
+< HTTP/1.1 200 OK
+< Date: Mon, 27 Jun 2016 13:24:38 GMT
+* Server dCache/2.17.0-SNAPSHOT is not blacklisted
+< Server: dCache/2.17.0-SNAPSHOT
+< Content-Type: application/json
+< Access-Control-Allow-Origin: *
+< Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+< Access-Control-Allow-Headers: Content-Type, Authorization
+< Vary: Accept-Encoding
+< Content-Length: 101
+< 
+{
+  "mtime" : 1466677540191,
+  "fileType" : "DIR",
+  "creationTime" : 1466677540191,
+  "size" : 512
+}
+
+```
+
 
 ```
 
