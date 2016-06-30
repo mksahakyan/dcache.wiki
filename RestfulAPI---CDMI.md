@@ -56,13 +56,10 @@ GET /api/v1/qos-manegment/qos/
 
 
 
-
 |name| Value | Description|
 |----------|:-------------|:------|
 | status | String |  "500" |
 | error  | String | "Internal server error" |
-
-
 
 
 ###
