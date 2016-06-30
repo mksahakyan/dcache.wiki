@@ -10,7 +10,7 @@
 Status: Implemented, Test, Production
 
 ###  1. Get list of Capabilities
-Get the  list of available capabilities corresponding to some specific quality of services supported by dCache bak-end. For example, storage requirements such as flexible allocation of disk or tape storage space.
+Get the  list of available capabilities corresponding to some specific quality of services supported by dCache back-end. For example, storage requirements such as flexible allocation of disk or tape storage space.
 
 #####  Prerequisites
 
