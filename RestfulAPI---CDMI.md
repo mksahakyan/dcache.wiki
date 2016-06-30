@@ -413,22 +413,17 @@ List of possible transition states are given in the following table.
 
 |qos| current state  | transition|
 |----------|:-------------|:------|
-| TAPE  | String | "internal Server Error" |
+| DISK  | TAPE | DISK + TAPE |
 | TAPE  | DISK + TAPE | TAPE |
 
-###  Response status
-```
-{
-"status" : "200"
-"message" : "Transition was successful"
-}
-```
+###  Response message body
 
-###
+###  Response 
 |name|  |Description |
 |----------|:-------------|:------|
 | status | String |  "200" |
 | message  | String | "successful" |
+
 
 #####  Error Response 
 ###
@@ -475,6 +470,17 @@ List of possible transition states are given in the following table.
 
 
 #####  Example
+
+
+
+
+```
+{
+"status" : "200"
+"message" : "Transition was successful"
+}
+```
+
 
 
 
