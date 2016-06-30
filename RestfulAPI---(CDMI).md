@@ -4,8 +4,8 @@
 |----------|:-------------|:------:|
 |Get list of Quality of Services for a file | GET /api/v1/qos-manegment/qos/file | |
 |Get list of Quality of Services for a directory | GET /api/v1/qos-manegment/qos/dir | |
-|Get  of  Quality of Service for a file |  GET /api/v1/qos-manegment/qos/file/{DISK|TAPe|DISK+TAPE} | |
-|Get  of  Quality of Service for a directory |  GET /api/v1/qos-manegment/qos/dir/{TAPE|DISk} | |
+|Get  of  Quality of Service for a file |  GET /api/v1/qos-manegment/qos/file/{DISK/TAPE/DISK+TAPE} | |
+|Get  of  Quality of Service for a directory |  GET /api/v1/qos-manegment/qos/dir/{TAPE/DISK} | |
 |Get Current qos Status   | GET /api/v1/qos-manegment/namespace/{path} | |
 |Update qos for the specified Object   | POST /api/v1/qos-manegment/namespace/{path} | |
 
