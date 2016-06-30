@@ -281,13 +281,7 @@ Content-Type: application/json
 | status | String |  "500" |
 | error  | String | "internal Server Error" |
 
-##### Example
 
-curl -v  -u username:pass   http://localhost:3880/api/v1/qos-manegment/qos/DISK
-
-or 
-
-curl -v  -u username:pass   http://localhost:3880/api/v1/qos-manegment/qos/TAPE
 
 ###  Get Current Status 
 
