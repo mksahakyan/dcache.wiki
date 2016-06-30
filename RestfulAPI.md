@@ -15,12 +15,12 @@ Status: Implemented, Test, Production
 Get metadata for a folder/file on dCache by path.
 
 
-### Prerequisites
+##### Prerequisites
 
 The user must have granted read access to the specified item.
 
 
-### HTTP request
+##### HTTP request
 
 ```
 
@@ -32,19 +32,75 @@ GET /avi/v1/namespace/{path}/
 ####  
 ....
 
-#####  Response headers
+
 
 #####  Response message body
 #### 
 
 |name| Value |Description | Requirement |
 |----------|:-------------|:------|:------|
-| status | String |  "200" |Mandatory |
-| message  | String | "successful" |Mandatory|
-| name  | String | List of available capabilities|Optional|
+| mtime  | String | List of available capabilities|Optional|
+| fileType  | String | List of available capabilities|Optional|
+| creationTime  | String | List of available capabilities|Optional|
+| size  | String | List of available capabilities|Optional|
 
 
-### Example
+
+#####  Response message body
+
+
+|name|  |Description |
+|----------|:-------------|:------|
+| status | String |  "200" |
+| message  | String | "successful" |
+
+
+#####  Error Response 
+###
+
+
+* The user is not authorized to make this transition
+
+|name| Value | Description|
+|----------|:-------------|:------|
+| status | String |  "401" |
+| error  | String | "Permission denied" |
+
+
+* The capabilities is not known/supported
+
+
+|name| Value | Description|
+|----------|:-------------|:------|
+| status | String |  "400" |
+| error  | String | "Not supported" |
+
+* The specific transition is not supported
+
+|name| Value | Description|
+|----------|:-------------|:------|
+| status | String |  "501" |
+| error  | String | "Not Implemented" |
+
+* The path does not exist
+
+
+
+|name| Value | Description|
+|----------|:-------------|:------|
+| status | String |  "404" |
+| error  | String | "Not Found" |
+
+* Internal Server Error
+
+|name| Value | Description|
+|----------|:-------------|:------|
+| status | String |  "500" |
+| error  | String | "internal Server Error" |
+
+
+
+##### Example
 
 
 Here are examples of how to get the metadata of a folder/file.
