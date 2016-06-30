@@ -104,7 +104,7 @@ A qos is described by the mean of structures listed in the following table.
 | status | String |  HTTP exception number, for example"200" OK | Mandatory  |
 | message | String |  Text describing weather the call was successful  | Optional |
 | error | String |  Text describing the reason of exception or error  | Optional |
-| BackendCapability |JSON Object | Data describing specific capability.|Optional |
+| BackendCapability |JSON Object | Data describing specific qos.|Optional |
 
 ###### BackendCapability Object
 ######
@@ -137,19 +137,26 @@ The user must have granted access. ????
 ##### 
 
 ```
-GET /avi/v1/qos-managment/qos/{DISK|TAPE|DISK+TAPE}
+GET /api/v1/qos-managment/qos/{DISK|TAPE|DISK+TAPE}
 ```
 
+#####  Example
 
+Get data for qos "DISK".
+ 
 ```
-GET /avi/v1/qos-managment/qos/DISK
+GET /api/v1/qos-managment/qos/DISK HTTP/1.1
 ```
 ##### Response message body
 
 
-###### "DISK"
+###### 
 #### 
 ```
+
+HTTP/1.1 200 OK
+Content-Type: application/json
+
 {
   "status" : "200",
   "message" : "successful"
@@ -163,16 +170,22 @@ GET /avi/v1/qos-managment/qos/DISK
    "targets" : [ ]
   }
   ```
-###### "TAPE"
+
 #### 
 
+Get data for "TAPE" qos.
+ 
+```
+GET /api/v1/qos-managment/qos/TAPE HTTP/1.1
 
-```
-GET /avi/v1/qos-managment/qos/TAPE
-```
+
 ##### Response message body
 
   ```
+
+HTTP/1.1 200 OK
+Content-Type: application/json
+
   {
     "status" : "200",
     "message" : "successful"
@@ -189,17 +202,22 @@ GET /avi/v1/qos-managment/qos/TAPE
 
 
 
-###### "DISK + TAPE"
+###### 
 #### 
 
-
-
+Get data for qos "DISK + TAPE".
+ 
 ```
-GET /avi/v1/qos-managment/qos/DISK+TAPE
+GET /api/v1/qos-managment/qos/DISK+TAPE  HTTP/1.1
 ```
+
 ##### Response message body
 
   ```
+
+HTTP/1.1 200 OK
+Content-Type: application/json
+
   {
     "status" : "200",
     "message" : "successful"
