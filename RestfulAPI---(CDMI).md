@@ -2,10 +2,10 @@
 
 | Common task    |      HTTP method (by path)      |  Status |
 |----------|:-------------|:------:|
-|Get list of Quality of Services for File | GET /api/v1/qos-manegment/qos/file | |
-|Get list of Quality of Services for Directory | GET /api/v1/qos-manegment/qos/dir | |
-|Get  of  Quality of Service |  GET /api/v1/qos-manegment/qos/file/{TYPE} | |
-|Get  of  Quality of Service |  GET /api/v1/qos-manegment/qos/dir/{TYPE} | |
+|Get list of Quality of Services for a file | GET /api/v1/qos-manegment/qos/file | |
+|Get list of Quality of Services for a directory | GET /api/v1/qos-manegment/qos/dir | |
+|Get  of  Quality of Service for a file |  GET /api/v1/qos-manegment/qos/file/{TYPE} | |
+|Get  of  Quality of Service for a directory |  GET /api/v1/qos-manegment/qos/dir/{TYPE} | |
 |Get Current qos Status   | GET /api/v1/qos-manegment/namespace/{path} | |
 |Update qos for the specified Object   | POST /api/v1/qos-manegment/namespace/{path} | |
 
