@@ -24,7 +24,7 @@ The user must have granted read access to the specified item.
 
 ```
 
-GET /avi/v1/namespace/{path}/k
+GET /avi/v1/namespace/{path}/
 
 ```
 
@@ -40,7 +40,8 @@ GET /avi/v1/namespace/{path}/k
 ```
 HTTP/1.1 200 OK
 Content-Type: application/json
-```k
+
+```
 #####  Response message body
 #### 
 
@@ -134,9 +135,7 @@ The user must have granted read access to the specified item.
 
 ##### HTTP request
 
-```
 
-```
 
 1. GET /api/vi/namespace/public/
 
@@ -147,7 +146,7 @@ The user must have granted read access to the specified item.
 4. GET /api/vi/namespace/public/?locality=true
 
 
-```
+
 | Name    |     Value     |  Description |
 |----------|:-------------|:------|
 | children | boolean | When set to true supplies the contents of the folder. Set to false by default. |
