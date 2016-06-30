@@ -39,19 +39,24 @@ GET /avi/v1/namespace/{path}/
 
 |name| Value |Description | Requirement |
 |----------|:-------------|:------|:------|
-| mtime  | String | List of available capabilities|Optional|
-| fileType  | String | List of available capabilities|Optional|
-| creationTime  | String | List of available capabilities|Optional|
-| size  | String | List of available capabilities|Optional|
-
-
+| mtime  | String | Object modification |Optional|
+| fileType  | String | object's type |Optional|
+| creationTime  | String | Object creation |Optional|
+| size  | String | Object size|Optional|
 
 
 #####  Error Response 
 ###
 
+* The user is not authenticated
 
-* The user is not authorized to make this transition
+|name| Value | Description|
+|----------|:-------------|:------|
+| status | String |  "401" |
+| error  | String | "Permission denied" |
+
+
+* The user is not authorized 
 
 |name| Value | Description|
 |----------|:-------------|:------|
