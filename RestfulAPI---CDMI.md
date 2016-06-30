@@ -99,15 +99,15 @@ A capabilities is described by the mean of structures listed in the following ta
 |BackendCapability| Type |Description | Requirement|
 |----------|:-------------|:------|:------|
 | name | String |  This structure describes the name of a capability. For example storage requirements such as flexible allocation of DISK or TAPE, or both DISK + TAPE storage space. |Optional |
-| metadata |JSON Object | Data describing specific capability, for example latency, bandwidth etc.| ???|
+| metadata |JSON Object | Data describing specific qos, for example latency, bandwidth etc.| ???|
 | targets | Array | Indicates possible transition status, for example object stored on TAPE could be stored as well on the DISK.   | Optional|
 
-###### Provided values of  metadata items
+###### Provided values of  metadata items.
 ######
 
 |metadata | Type |Description |Requirement|
 |----------|:-------------|:------|:------|
-| latency | String |  | Optional|
+| latency | String | Contains the provided maximum time to first byte (in milliseconds) | Optional|
 | bandwith |String ||Optional |
 
 
