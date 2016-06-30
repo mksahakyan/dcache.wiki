@@ -48,13 +48,6 @@ GET /api/v1/qos-manegment/qos/
 #####  Error Response 
 ###
 
-* The user is not authenticated
-
-|name| Value | Description|
-|----------|:-------------|:------|
-| status | String |  "401" |
-| error  | String | "Permission denied" |
-
 
 * The user is not authorized 
 
@@ -64,39 +57,12 @@ GET /api/v1/qos-manegment/qos/
 | error  | String | "Permission denied" |
 
 
-* The capabilities is not known/supported
-
-
-|name| Value | Description|
-|----------|:-------------|:------|
-| status | String |  "400" |
-| error  | String | "Not supported" |
-
-* The specific transition is not supported
-
-|name| Value | Description|
-|----------|:-------------|:------|
-| status | String |  "501" |
-| error  | String | "Not Implemented" |
-
-* The path does not exist
-
-
-
-|name| Value | Description|
-|----------|:-------------|:------|
-| status | String |  "404" |
-| error  | String | "Not Found" |
-
 * Internal Server Error
 
 |name| Value | Description|
 |----------|:-------------|:------|
 | status | String |  "500" |
 | error  | String | "internal Server Error" |
-
-
-
 
 
 
