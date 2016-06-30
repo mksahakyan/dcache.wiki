@@ -101,6 +101,21 @@ The following shows error response:
 Query data for a specific qos.
 A qos is described by the mean of structures listed in the following table.
 
+
+#####  Prerequisites
+
+The user must have granted access. ????
+
+#####  Response headers
+......
+
+##### HTTP request
+##### 
+
+```
+GET /api/v1/qos-managment/qos/{DISK|TAPE|DISK+TAPE}
+```
+
 ###### Response Object
 ######
 
@@ -134,16 +149,6 @@ A qos is described by the mean of structures listed in the following table.
 #####  Prerequisites
 
 The user must have granted access. ????
-
-#####  Response headers
-......
-
-##### HTTP request
-##### 
-
-```
-GET /api/v1/qos-managment/qos/{DISK|TAPE|DISK+TAPE}
-```
 
 #####  Example
 
@@ -381,9 +386,6 @@ Content-Type: application/json
 | error  | String | "internal Server Error" |
 
 
-
-
-
 ### Update CDMI Object 
 
 ###
@@ -406,6 +408,17 @@ POST /avi/v1/qos-managment/namespace/{path}
 "qos" : "TAPE"
 }
 ```
+
+where qos is transition status from one qos to another.
+
+list of possible transition states are given in the following table.
+
+
+|qos| current state  | transtion|
+|----------|:-------------|:------|
+| DISK | String |  "500" |
+| error  | String | "internal Server Error" |
+
 
 ###  Response status
 ```
