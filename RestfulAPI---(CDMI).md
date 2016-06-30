@@ -426,9 +426,10 @@ POST /api/v1/qos-managment/namespace/{path}
 #####  Request headers
 ####  
 
+```
 Accept: application/json
 Content-Type: application/json
-
+```
 
 #####  Response headers
 ####  
