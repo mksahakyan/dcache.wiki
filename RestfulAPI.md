@@ -6,8 +6,7 @@
 |----------|:-------------|:------:|
 | Get metadata for a folder | GET /avi/v1/namespace/{path} | Implemented|
 | List the children of a folder | GET /avi/v1/namespace/{path}/?children=true | Implemented |
-| Get locality of a file | GET /avi/v1/qos/{path}/?locality=true | Implemented |
-| Move a file |  | |
+| Move a file |  | Implemented|
 | Create a folder | POST /api/v1/namespace/{parent-path}/ | |
 
 Status: Implemented, Test, Production
