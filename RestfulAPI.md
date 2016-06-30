@@ -25,6 +25,8 @@ The user must have granted read access to the specified item.
 ```
 
 GET /avi/v1/namespace/{path}/
+GET /avi/v1/namespace/{path}/?children=true
+GET /avi/v1/namespace/{path}/?locality=true
 
 ```
 * QueryParametrs
@@ -137,20 +139,6 @@ Query metadata for the specified folder's children.
 
 
 
-
-
-1. GET /api/vi/namespace/public/
-
-2. GET /api/vi/namespace/public/file1
-
-3. GET /api/vi/namespace/public/?children=true
-
-4. GET /api/vi/namespace/public/?locality=true
-
-
-
-
-
 ### Response
 
 
@@ -190,10 +178,12 @@ Response
 }
 
 ```
-2. Query metadata of a file
+
+### Example: Query metadata of a file
+```
 
 curl -v  -u admin:dickerelch   http://localhost:3880/api/v1/namespace/public/testFile1
-
+```
 ```
 < HTTP/1.1 200 OK
 < Date: Mon, 27 Jun 2016 14:41:17 GMT
@@ -214,53 +204,14 @@ curl -v  -u admin:dickerelch   http://localhost:3880/api/v1/namespace/public/tes
 }
 ```
  
-3. ### List the children of a folder
+ ### Example  List the children of a folder
 
 curl -v  -u admin:dickerelch   http://localhost:3880/api/v1/namespace/public/\?children\=true
  
- ###
- ###
-```
 
-< HTTP/1.1 200 OK
-< Date: Mon, 27 Jun 2016 14:16:24 GMT
-* Server dCache/2.17.0-SNAPSHOT is not blacklisted
-< Server: dCache/2.17.0-SNAPSHOT
-< Content-Type: application/json
-< Access-Control-Allow-Origin: *
-< Access-Control-Allow-Methods: GET, POST, DELETE, PUT
-< Access-Control-Allow-Headers: Content-Type, Authorization
-< Vary: Accept-Encoding
-< Content-Length: 3611
-< 
-{
-  "children" : [ {
-    "fileName" : "testFile1",
-    "isUploading" : false,
-    "mtime" : 1467036980970,
-    "fileType" : "REGULAR",
-    "creationTime" : 1467036965593,
-    "size" : 378
-  }, {
-    "fileName" : "testFile2",
-    "isUploading" : false,
-    "mtime" : 1467036982178,
-    "fileType" : "REGULAR",
-    "creationTime" : 1467036982096,
-    "size" : 378
-  } ],
-  "mtime" : 1467036983408,
-  "fileType" : "DIR",
-  "creationTime" : 1466677540191,
-  "size" : 512
-}   
-```
 
-4. ### Query locality of a file
 
-curl -v  -u admin:dickerelch   http://localhost:3880/api/v1/namespace/public/\?locality\=true
- ### 
- ### 
+
 ```
 < HTTP/1.1 200 OK
 < Date: Mon, 27 Jun 2016 14:43:39 GMT
