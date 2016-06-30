@@ -74,11 +74,11 @@ GET /api/v1/qos-manegment/qos/
 ###
 
 #####  Example
-
-GET api/v1/qos-manegment/qos/ HTTP/1.1
-
+```
+GET api/v1/qos-manegment/qos/   HTTP/1.1
+```
 The following shows response:
-
+```
 HTTP/1.1 200 OK
 Content-Type: application/json
 
@@ -88,7 +88,7 @@ Content-Type: application/json
    "message" : "successful",
    "name" : ["DISK", "TAPE", "DISK + TAPE"]
 }
-
+```
 
 ### 2. GET Capability
 ###
