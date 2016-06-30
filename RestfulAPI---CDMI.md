@@ -169,6 +169,7 @@ Content-Type: application/json
         }
    "targets" : [ ]
   }
+
   ```
 
 #### 
@@ -178,6 +179,7 @@ Get data for "TAPE" qos.
 ```
 GET /api/v1/qos-managment/qos/TAPE HTTP/1.1
 
+```
 
 ##### Response message body
 
