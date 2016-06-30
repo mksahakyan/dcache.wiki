@@ -307,7 +307,7 @@ Response body returns JSON object described by the following structures.
 | message  | String | "successful" |Mandatory|
 | status  | String | |Mandatory --???|
 
-Example 
+##### Example 
 
  
 ```
@@ -376,10 +376,10 @@ Content-Type: application/json
 | error  | String | "internal Server Error" |
 
 
-##### Example
 
 
-# Update CDMI Object 
+
+### Update CDMI Object 
 
 ###
 
