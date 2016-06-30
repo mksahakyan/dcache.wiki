@@ -277,7 +277,7 @@ Content-Type: application/json
 
 |name| Value | Description|
 |----------|:-------------|:------|
-| status | String |  "400" |
+| status | String |  "400" |The following shows successful response:
 | error  | String | "Not supported" |
 
 
@@ -329,7 +329,7 @@ Response body returns JSON object described by the following structures.
 GET /api/v1/qos-managment/qos/myFolder/myFile/  HTTP/1.1
 ```
 
-##### Response message body
+The following shows successful response:
 
   ```
 
@@ -407,7 +407,7 @@ The user must have granted read access to the specified item. ????
 POST /api/v1/qos-managment/namespace/{path}
 ```
 
-#####  Request Body
+#####  Request message body
 ```
 {
 "qos" : "TAPE"
@@ -486,6 +486,8 @@ Accept: application/json
 Content-Type: application/json
 
 ```
+
+The following shows successful response:
 
 ```
 
