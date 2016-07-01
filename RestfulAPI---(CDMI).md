@@ -160,7 +160,7 @@ GET /api/v1/qos-management/qos/file/{disk|tape|disk+tape}
 |metadata | Type |Description |Requirement|
 |----------|:-------------|:------|:------|
 | cdmi_data_redundancy_provided | String | The number of copies.| Optional|
-| cdmi_geographic_placement |String |Geolocation |Optional |
+| cdmi_geographic_placement_provided |String |Geolocation |Optional |
 | cdmi_latency_provided |String |Maximum time to first byte in milliseconds |Optional |
 
 
@@ -194,7 +194,7 @@ Content-Type: application/json
    "name" : "DISK",
    "metadata" : {
         "cdmi_data_redundancy_provided" : "1",
-        "cdmi_geographic_placement": "DE",
+        "cdmi_geographic_placement_provided": "DE",
         "cdmi_latency_provided" : "100"
         }
    "transition" : [ ]
@@ -225,7 +225,7 @@ Content-Type: application/json
     "name" : "TAPE",
     "metadata" : {
         "cdmi_data_redundancy_provided" : "1",
-        "cdmi_geographic_placement": "DE",
+        "cdmi_geographic_placement_provided": "DE",
         "cdmi_latency_provided" : "600000"
          }
    "transition" : ["DISK + TAPE"]
@@ -258,7 +258,7 @@ Content-Type: application/json
             "name" : "DISK + TAPE",
             "metadata" : {
                 "cdmi_data_redundancy_provided" : "2",
-                "cdmi_geographic_placement": "DE",
+                "cdmi_geographic_placement_provided": "DE",
                 "cdmi_latency_provided" : "100"
                  }
             "transition" : ["TAPE"]
