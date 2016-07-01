@@ -46,7 +46,7 @@ Content-Type: application/json
 |----------|:-------------|:------|:------|
 | status | String |  "200" | Mandatory |
 | message  | String | "successful" |Mandatory|
-| name  | String | List of available qos.|Optional|
+| name  | String | List of available capabilities|Optional|
 
 
 
@@ -115,8 +115,7 @@ The following shows error response:
 ###  1.1. Get list of Quality of Services for directory
 
 Get the  list of available qos  for  a directory  object corresponding to some specific quality of services supported by dCache back-end.
- 
-Currently two qos are supported: disk or tape storage space.
+ Currently two qos are supported: disk or tape storage space.
 
 #####  Prerequisites
 
@@ -195,7 +194,7 @@ Content-Type: application/json
 {
    "status" : "200",
    "message" : "successful",
-   "name" : ["DISK", "TAPE"]
+   "name" : ["DISK", "TAPE", "DISK + TAPE"]
 }
 ```
 
@@ -254,9 +253,11 @@ GET /api/v1/qos-management/qos/file/{disk|tape|disk+tape}
 |BackendCapability| Type |Description | Requirement|
 |----------|:-------------|:------|:------|
 | name | String |  The name of a qos. For example storage requirements such as flexible allocation of DISK or TAPE, or both DISK + TAPE storage space. |Optional |
-| metadata |JSON Object | Data describing specific qos, please see CDMI specification for more details (https://docs.google.com/document/d/1ovUl8G1SyyAX_pBaiEu7Yu34Vxnc3-sjvPuXIu6E1MM/edit#heading=h.ol78x7m3e19g).| ???|
+.| metadata |JSON Object | Data describing specific qos, please see CDMI specification for more details.| ???|
 | transition | Array | Indicates possible transition status, for example,  user  might want to change the  qos for  the stored  objects.   | Optional|
 
+
+CDMI specification (https://docs.google.com/document/d/1ovUl8G1SyyAX_pBaiEu7Yu34Vxnc3-sjvPuXIu6E1MM/edit#heading=h.ol78x7m3e19g)
 
 ###### Provided values of  metadata items.
 ######
