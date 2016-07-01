@@ -112,7 +112,7 @@ The following shows error response:
 
 ###  1.1. Get list of Quality of Services for directory objects.
 
-Get the  list of available QoS  for a directory  object corresponding to some specific quality of services supported by dCache back-end.
+Get the  list of available QoS  for  directory  objects corresponding to some specific quality of services supported by dCache back-end.
 
 
 #####  Prerequisites
