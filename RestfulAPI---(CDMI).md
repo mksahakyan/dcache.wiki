@@ -279,7 +279,7 @@ The user must have granted access. ????
 Get data for qos "DISK".
  
 ```
-GET /api/v1/qos-management/qos/disk HTTP/1.1
+GET /api/v1/qos-management/qos/file/disk HTTP/1.1
 ```
 ##### Response message body
 
@@ -312,7 +312,7 @@ Content-Type: application/json
 Get data for "TAPE" qos.
  
 ```
-GET /api/v1/qos-management/qos/tape HTTP/1.1
+GET /api/v1/qos-management/qos/file/tape HTTP/1.1
 
 ```
 
@@ -346,7 +346,7 @@ Content-Type: application/json
 Get data for qos "DISK + TAPE".
  
 ```
-GET /api/v1/qos-management/qos/disk+tape  HTTP/1.1
+GET /api/v1/qos-management/qos/file/disk+tape  HTTP/1.1
 ```
 
 ##### Response message body
