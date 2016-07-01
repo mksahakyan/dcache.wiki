@@ -240,7 +240,7 @@ GET /api/v1/qos-management/qos/file/{disk|tape|disk+tape}
 
 |Name | Type |Description | Requirement|
 |----------|:-------------|:------|:------|
-| status | String |  HTTP exception number, for example"200" OK. | Mandatory  |
+| status | String |  HTTP status code number  | Mandatory  |
 | message | String |  Text describing whether   the call was successful  or not. | Optional |
 | error | String |  Text describing the reason of exception or error.  | Optional |
 | BackendCapability |JSON Object | Data describing specific QoS.|Optional |
@@ -274,7 +274,7 @@ The user must have granted access. ????
 
 #####  Example
 
-Get data for "DISK" QoS.
+Get data describing  "DISK" QoS.
  
 ```
 GET /api/v1/qos-management/qos/file/disk HTTP/1.1
@@ -307,7 +307,7 @@ Content-Type: application/json
 
 #### 
 
-Get data for "TAPE" QoS.
+Get data describing "TAPE" QoS.
  
 ```
 GET /api/v1/qos-management/qos/file/tape HTTP/1.1
@@ -341,7 +341,7 @@ Content-Type: application/json
 ###### 
 #### 
 
-Get data for  "DISK + TAPE" QoS.
+Get data describing  "DISK + TAPE" QoS.
  
 ```
 GET /api/v1/qos-management/qos/file/disk+tape  HTTP/1.1
