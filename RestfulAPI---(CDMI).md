@@ -464,7 +464,7 @@ The user must have granted access. ????
 
 #####  Example
 
-Get data for "DISK" QoS.
+Get data describing "DISK" QoS.
  
 ```
 GET /api/v1/qos-management/qos/directory/disk HTTP/1.1
@@ -497,7 +497,7 @@ Content-Type: application/json
 
 #### 
 
-Get data for "TAPE" QoS.
+Get data describing "TAPE" QoS.
  
 ```
 GET /api/v1/qos-management/qos/directory/tape HTTP/1.1
