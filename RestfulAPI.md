@@ -81,7 +81,7 @@ Content-Type: application/json
 | status | String |  "400" |
 | error  | String | "Bad request" |
 
-* The path does not exist
+* The item does not exist
 
 
 |name| Value | Description|
