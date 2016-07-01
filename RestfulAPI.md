@@ -238,8 +238,7 @@ The following shows successful response:
   "fileType" : "REGULAR",
   "creationTime" : 1467036965593,
   "size" : 378
-* Connection #0 to host localhost left intact
-}%   
+} 
 ```
 
 
