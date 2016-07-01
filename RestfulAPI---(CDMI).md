@@ -2,10 +2,10 @@
 
 | Common task    |      HTTP method (by path)      |  Status |
 |----------|:-------------|:------:|
-|Get list of Quality of Services for a file | GET /api/v1/qos-management/qos/file | |
-|Get list of Quality of Services for a directory | GET /api/v1/qos-management /qos/directory | |
-|Get  dataof  Quality of Service for a file |  GET /api/v1/qos-management/qos/file/{disk/tape/disk+tape} | |
-|Get  of  Quality of Service for a directory |  GET /api/v1/qos-management/qos/dir/{TAPE/DISK} | |
+|Get list of Quality of Services (QoS) for a file | GET /api/v1/qos-management/qos/file | |
+|Get list of (QoS)for a directory | GET /api/v1/qos-management /qos/directory | |
+|Get data describing a specific QoS for a file |  GET /api/v1/qos-management/qos/file/{disk/tape/disk+tape} | |
+|Get data describing a specific QoS for a directory |  GET /api/v1/qos-management/qos/dir/{TAPE/DISK} | |
 |Get Current qos Status   | GET /api/v1/qos-management/namespace/{path} | |
 |Update qos for the specified Object   | POST /api/v1/qos-management/namespace/{path} | |
 
@@ -13,7 +13,7 @@ Status: Implemented, Test, Production
 
 
 
-###  1. Get list of Quality of Services (QoS) for file objects.
+###  1. Get list of Quality of Services for file objects.
 Get the  list of available QoS for a file objects corresponding to some specific quality of services supported by dCache back-end.
  For example, storage requirements such as flexible allocation of disk or tape storage space.
 
