@@ -208,7 +208,7 @@ The following shows error response:
 ```
 
 
-### 2. GET data for the specified QoS for file  objects. 
+### 2. Get data describing a specific QoS for a file.
 
 
 All QoS objects for file objects are specified by "name",  "transition"  attributes. If present, the QoS objects should also contain data system metadata values which are described in the following sections.
@@ -416,7 +416,7 @@ Content-Type: application/json
 | status | String |  "500" |
 | error  | String | "internal Server Error" |
 
-### 2.2 GET  data describing a specific QoS for a directory  objects. 
+### 2.2 Get data describing a specific QoS for a  directory. 
 
 The two currently available QoS for directories are described using the same attributes, with the only difference of the "transition" attribute.
 
