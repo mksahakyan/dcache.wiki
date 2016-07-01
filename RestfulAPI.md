@@ -1,11 +1,11 @@
 
 | Common task    |      HTTP method (by path)      |  Status |
 |----------|:-------------|:------:|
-| Get metadata for a folder | GET /avi/v1/namespace/{path} | Implemented|
-| Get metadata for a folder including  children | GET /avi/v1/namespace/{path}/?children=true | Implemented|
-| Query locality of a file | GET /avi/v1/namespace/{path}/?locality=true | Implemented|
-| Move  files/folder | POST /avi/v1/filemanipulation/{path} | Implemented|
-| Create a folder | POST /api/v1/namespace/{parent-path}/ | - |
+|1 Get metadata for a folder | GET /avi/v1/namespace/{path} | Implemented|
+|1.2 Get metadata for a folder including  children | GET /avi/v1/namespace/{path}/?children=true | Implemented|
+|1.3 Query locality of a file | GET /avi/v1/namespace/{path}/?locality=true | Implemented|
+|2. Move  files/folder | POST /avi/v1/filemanipulation/{path} | Implemented|
+|3. Create a folder | POST /api/v1/namespace/{parent-path}/ | - |
 
 Status: Implemented, Test, Production
 
@@ -132,7 +132,7 @@ The following shows successful response:
 ```
 
 
-###  Get metadata for a folder including children
+### 1.2 Get metadata for a folder including children
 
 Query metadata for the specified folder's children.
 
@@ -149,7 +149,7 @@ If successful, this method returns Json object containing metadata of the folder
 
 Please check [Error Responses] section for more details about how errors are returned.
 
-### More examples
+### Examples
 
 1. Query metadata of a folder
 
