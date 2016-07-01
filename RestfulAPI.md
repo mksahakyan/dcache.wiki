@@ -136,7 +136,7 @@ Here are examples of how to get the metadata of a file.
 
 ```
 
-1.1. GET /api/vi/namespace/public/myFile HTTP/1.1
+1.1. GET /api/vi/namespace/public/myFile/ HTTP/1.1
 
 ```
 The following shows successful response:
@@ -200,7 +200,11 @@ The following shows successful response:
     "creationTime" : 1467036982096,
     "size" : 378
   }
-]
+],
+  "mtime" : 1467036983408,
+  "fileType" : "DIR",
+  "creationTime" : 1466677540191,
+  "size" : 512    
 }
 
 
