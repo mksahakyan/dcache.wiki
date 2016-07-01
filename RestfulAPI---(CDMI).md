@@ -210,11 +210,11 @@ The following shows error response:
 ```
 
 
-### 2. GET data for specific qos. 
+### 2. GET data for specific qos for files. 
 ###
 
-Query data for a specific qos.
-A qos is described by the mean of structures listed in the following table.
+All QoS objects for data objects and container objects SHOULD specify following attributes. 
+A qos is described by metadata.
 
 
 #####  Prerequisites
