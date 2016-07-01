@@ -26,6 +26,7 @@ Get the  list of available QoS for a file objects corresponding to some specific
 
 ```
 GET /api/v1/qos-management/qos/file
+
 ```
 #####  Request headers
 ####  
@@ -37,7 +38,8 @@ GET /api/v1/qos-management/qos/file
 
 ```
 Content-Type: application/json
-```qos
+
+``
 
 #####  Response message body
 #### 
