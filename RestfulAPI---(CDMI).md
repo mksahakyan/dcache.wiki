@@ -260,7 +260,7 @@ GET /api/v1/qos-management/qos/file/{disk|tape|disk+tape}
 | transition | Array | Indicates possible transition status, for example,  user  might want to change the  QoS for  the stored  objects.   | Optional|
 
 
-CDMI specification (https://docs.google.com/document/d/1ovUl8G1SyyAX_pBaiEu7Yu34Vxnc3-sjvPuXIu6E1MM/edit#heading=h.ol78x7m3e19g)
+CDMI specification is provided here: https://docs.google.com/document/d/1ovUl8G1SyyAX_pBaiEu7Yu34Vxnc3-sjvPuXIu6E1MM/edit#heading=h.ol78x7m3e19g.
 
 ###### Provided values of  metadata items.
 ######
