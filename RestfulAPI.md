@@ -215,7 +215,7 @@ Here are examples of how to query locality of a file.
 
 ```
 
-1.2 GET /api/vi/namespace/public/myFile/?locality=true HTTP/1.1
+1.3 GET /api/vi/namespace/public/myFile/?locality=true HTTP/1.1
 
 ```
 The following shows successful response:
