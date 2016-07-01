@@ -2,12 +2,12 @@
 
 | Common task    |      HTTP method (by path)      |  Status |
 |----------|:-------------|:------:|
-|Get list of Quality of Services for a file | GET /api/v1/qos-manegment/qos/file | |
-|Get list of Quality of Services for a directory | GET /api/v1/qos-manegment/qos/dir | |
-|Get  of  Quality of Service for a file |  GET /api/v1/qos-manegment/qos/file/{DISK/TAPE/DISK+TAPE} | |
-|Get  of  Quality of Service for a directory |  GET /api/v1/qos-manegment/qos/dir/{TAPE/DISK} | |
-|Get Current qos Status   | GET /api/v1/qos-manegment/namespace/{path} | |
-|Update qos for the specified Object   | POST /api/v1/qos-manegment/namespace/{path} | |
+|Get list of Quality of Services for a file | GET /api/v1/qos-management/qos/file | |
+|Get list of Quality of Services for a directory | GET /api/v1/qos-management /qos/dir | |
+|Get  of  Quality of Service for a file |  GET /api/v1/qos-management/qos/file/{DISK/TAPE/DISK+TAPE} | |
+|Get  of  Quality of Service for a directory |  GET /api/v1/qos-management/qos/dir/{TAPE/DISK} | |
+|Get Current qos Status   | GET /api/v1/qos-management/namespace/{path} | |
+|Update qos for the specified Object   | POST /api/v1/qos-management/namespace/{path} | |
 
 Status: Implemented, Test, Production
 
@@ -22,7 +22,7 @@ Get the  list of available qos  corresponding to some specific quality of servic
 ####  
 
 ```
-GET /api/v1/qos-manegment/qos/
+GET /api/v1/qos-management/qos/
 ```
 #####  Request headers
 ####  
@@ -77,7 +77,7 @@ GET /api/v1/qos-manegment/qos/
 
 #####  Example
 ```
-GET api/v1/qos-manegment/qos/   HTTP/1.1
+GET api/v1/qos-management/qos/   HTTP/1.1
 ```
 The following shows successful response:
 ```
@@ -120,7 +120,7 @@ The user must have granted access. ????
 ##### 
 
 ```
-GET /api/v1/qos-managment/qos/{DISK|TAPE|DISK+TAPE}
+GET /api/v1/qos-management/qos/{DISK|TAPE|DISK+TAPE}
 ```
 #####  Request headers
 ####  
@@ -170,7 +170,7 @@ The user must have granted access. ????
 Get data for qos "DISK".
  
 ```
-GET /api/v1/qos-managment/qos/DISK HTTP/1.1
+GET /api/v1/qos-management/qos/DISK HTTP/1.1
 ```
 ##### Response message body
 
@@ -202,7 +202,7 @@ Content-Type: application/json
 Get data for "TAPE" qos.
  
 ```
-GET /api/v1/qos-managment/qos/TAPE HTTP/1.1
+GET /api/v1/qos-management/qos/TAPE HTTP/1.1
 
 ```
 
@@ -235,7 +235,7 @@ Content-Type: application/json
 Get data for qos "DISK + TAPE".
  
 ```
-GET /api/v1/qos-managment/qos/DISK+TAPE  HTTP/1.1
+GET /api/v1/qos-management/qos/DISK+TAPE  HTTP/1.1
 ```
 
 ##### Response message body
@@ -319,7 +319,7 @@ The user must have granted read access to the specified item. ????
 ##### HTTP request
   
 ```
-GET /avi/v1/qos-managment/namespace/{path}
+GET /avi/v1/qos-management/namespace/{path}
 ```
 
 #####  Request headers
@@ -345,7 +345,7 @@ Response body returns JSON object described by the following structures.
 
  
 ```
-GET /api/v1/qos-managment/qos/myFolder/myFile/  HTTP/1.1
+GET /api/v1/qos-management/qos/myFolder/myFile/  HTTP/1.1
 ```
 
 The following shows successful response:
@@ -423,7 +423,7 @@ The user must have granted read access to the specified item. ????
 #####  HTTP request
 
 ```
-POST /api/v1/qos-managment/namespace/{path}
+POST /api/v1/qos-management/namespace/{path}
 ```
 #####  Request headers
 ####  
@@ -511,7 +511,7 @@ List of possible transition states are given in the following table.
 
 ```
  
-POST  /api/v1/qos-managment/namespace/{path}/  HTTP/1.1
+POST  /api/v1/qos-management/namespace/{path}/  HTTP/1.1
 Accept: application/json
 Content-Type: application/json
 
