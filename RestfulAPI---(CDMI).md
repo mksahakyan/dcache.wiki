@@ -3,7 +3,7 @@
 | Common task    |      HTTP method (by path)      |  Status |
 |----------|:-------------|:------:|
 |Get list of Quality of Services for a file | GET /api/v1/qos-management/qos/file | |
-|Get list of Quality of Services for a directory | GET /api/v1/qos-management /qos/dir | |
+|Get list of Quality of Services for a directory | GET /api/v1/qos-management /qos/directory | |
 |Get  of  Quality of Service for a file |  GET /api/v1/qos-management/qos/file/{disk/tape/disk+tape} | |
 |Get  of  Quality of Service for a directory |  GET /api/v1/qos-management/qos/dir/{TAPE/DISK} | |
 |Get Current qos Status   | GET /api/v1/qos-management/namespace/{path} | |
@@ -23,7 +23,7 @@ Get the  list of available qos  corresponding to some specific quality of servic
 ####  
 
 ```
-GET /api/v1/qos-management/qos/
+GET /api/v1/qos-management/qos/file
 ```
 #####  Request headers
 ####  
@@ -81,7 +81,7 @@ Content-Type: application/json
 
 #####  Example
 ```
-GET api/v1/qos-management/qos/   HTTP/1.1
+GET api/v1/qos-management/qos/file   HTTP/1.1
 ```
 The following shows successful response:
 ```
@@ -124,7 +124,7 @@ The user must have granted access. ????
 ##### 
 
 ```
-GET /api/v1/qos-management/qos/{disk|tape|disk+tape}
+GET /api/v1/qos-management/qos/file/{disk|tape|disk+tape}
 ```
 #####  Request headers
 ####  
