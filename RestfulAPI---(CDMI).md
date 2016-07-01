@@ -254,7 +254,7 @@ GET /api/v1/qos-management/qos/file/{disk|tape|disk+tape}
 |----------|:-------------|:------|:------|
 | name | String |  The name of a qos. For example storage requirements such as flexible allocation of DISK or TAPE, or both DISK + TAPE storage space. |Optional |
 | metadata |JSON Object | Data describing specific qos, please see CDMI specification for more details.| ???|
-| transition | Array | Indicates possible transition status, for example,  user  might want to change the  qos for  the stored  objects.   | Optional|
+| transition | Array | Indicates possible transition status, for example,  user  might want to change the  QoS for  the stored  objects.   | Optional|
 
 
 CDMI specification (https://docs.google.com/document/d/1ovUl8G1SyyAX_pBaiEu7Yu34Vxnc3-sjvPuXIu6E1MM/edit#heading=h.ol78x7m3e19g)
@@ -276,7 +276,7 @@ The user must have granted access. ????
 
 #####  Example
 
-Get data for qos "DISK".
+Get data for "DISK" QoS.
  
 ```
 GET /api/v1/qos-management/qos/file/disk HTTP/1.1
@@ -309,7 +309,7 @@ Content-Type: application/json
 
 #### 
 
-Get data for "TAPE" qos.
+Get data for "TAPE" QoS.
  
 ```
 GET /api/v1/qos-management/qos/file/tape HTTP/1.1
@@ -343,7 +343,7 @@ Content-Type: application/json
 ###### 
 #### 
 
-Get data for qos "DISK + TAPE".
+Get data for  "DISK + TAPE" QoS.
  
 ```
 GET /api/v1/qos-management/qos/file/disk+tape  HTTP/1.1
