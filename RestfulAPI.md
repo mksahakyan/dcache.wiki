@@ -24,9 +24,9 @@ The user must have granted read access to the specified item.
 
 ```
 
-GET /avi/v1/namespace/{path}/
-GET /avi/v1/namespace/{path}/?children=true
-GET /avi/v1/namespace/{path}/?locality=true
+GET /api/v1/namespace/{path}/
+GET /api/v1/namespace/{path}/?children=true
+GET /api/v1/namespace/{path}/?locality=true
 
 ```
 * Query Parametrs
@@ -34,7 +34,7 @@ GET /avi/v1/namespace/{path}/?locality=true
 | Name    |     Value     |  Description |
 |----------|:-------------|:------|
 | children | boolean | When set to true supplies the contents of the folder. Set to false by default. |
-| locality | boolean | When set to true returns locality of file (ONLINE/NEARLINE/ONlINE + NEARLINE). |
+| locality | boolean | When set to true returns locality of file (ONLINE/NEARLINE/ONLINE + NEARLINE). |
 
 
 #####  Request headers###
@@ -393,7 +393,7 @@ Create a new folder in a specified parent item or parent path.
 
 ##### Prerequisites
 
-To create a folder, the user must have granted the app write access to the parent folder of the new folder.
+To create a folder, the user must have granted the  write access to the parent folder of the new folder.
 
 
 ##### HTTP request
