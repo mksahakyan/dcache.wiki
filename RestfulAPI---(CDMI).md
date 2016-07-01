@@ -49,7 +49,7 @@ Content-Type: application/json
 |----------|:-------------|:------|:------|
 | status | String |  "200" | Mandatory |
 | message  | String | "successful" |Mandatory|
-| name  | String | List of available capabilities|Optional|
+| name  | String | List of available QoS|Optional|
 
 
 
