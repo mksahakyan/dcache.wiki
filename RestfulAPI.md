@@ -37,7 +37,7 @@ GET /avi/v1/namespace/{path}/?locality=true
 | locality | boolean | When set to true returns locality of file (ONLINE/NEARLINE/ONlINE + NEARLINE). |
 
 
-#####  Request headers
+#####  Request headers###
 ####  
 ....
 
@@ -53,7 +53,7 @@ Content-Type: application/json
 ```
 #####  Response message body
 #### 
-
+###
 |name| Value |Description | Requirement |
 |----------|:-------------|:------|:------|
 | mtime  | String | Item modification |Optional|
@@ -262,15 +262,6 @@ POST api/v1/namespace/fm/{source-path}
 ```
 
 
-Example:
-     *                     curl -u admin:dickerelch -H "Accept: application/json" -H "Content-Type: application/json" -X POST
-     *                     http://localhost:2880/api/v1/namespace/fm/public/test-File1
-     *                     --data  "{"parent": '/replica', "name": ''}"
-     *                     <p>
-     *                     curl -u admin:dickerelch -H "Accept: application/json" -H "Content-Type: application/json" -X POST
-     *                     http://localhost:2880/api/v1/namespace/fm/public/test-File1
-     *                     --data  "{"parent": '/replica', "name": 'newNAme'}"
-
 
 
 #####  Request headers
@@ -354,23 +345,36 @@ Content-Type: application/json
 
 ##### Example
 
+```
+POST /api/vi/fm/ HTTP/1.1
+
+ -H "Accept: application/json"
+ -H "Content-Type: application/json" 
+```
+
+```
+{
+"parent": '/replica',
+ "name": ''
+}
+
+```
 
 
 
 
-
-# Create a new folder
+### Create a new folder
 
 
 Create a new folder in a specified parent item or parent path.
 
 
-### Prerequisites
+##### Prerequisites
 
 To create a folder, the user must have granted the app write access to the parent folder of the new folder.
 
 
-### HTTP request
+##### HTTP request
 
 
 ```
@@ -380,7 +384,7 @@ POST /api/v1/namespace/{parent-path}/
 ```
 
 
-### Request body
+##### Request body
 
 
 In the request body, supply a JSON representation of a folder.
@@ -399,7 +403,7 @@ In the request body, supply a JSON representation of a folder.
 ```
 
 
-### Example
+##### Example
 
 
 Here is an example of how to create a new folder.
@@ -430,7 +434,7 @@ Accept: application/json
 | forceOption | String | When a folder with a matching name exists, two `forceCreate` are available: `rename` or `replace`. If `forceCreate` is not provide and the folder exists error message will be returned. |
 
 
-### Response
+##### Response
 
 
 If successful, this method returns Json object summarizing metadata of the folder.
@@ -451,7 +455,7 @@ Content-type: application/json
 ```
 
 
-### Error response
+##### Error response
 
 
 Please check [Error Responses] section for more details about how errors are returned.
