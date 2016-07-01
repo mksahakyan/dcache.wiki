@@ -5,7 +5,7 @@
 |Get list of Quality of Services (QoS) for a file | GET /api/v1/qos-management/qos/file | |
 |Get list of QoS for a directory | GET /api/v1/qos-management /qos/directory | |
 |Get data describing a specific QoS for a file |  GET /api/v1/qos-management/qos/file/{disk/tape/disk+tape} | |
-|Get data describing a specific QoS for a directory |  GET /api/v1/qos-management/qos/dir/{TAPE/DISK} | |
+|Get data describing a specific QoS for a directory |  GET /api/v1/qos-management/qos/dir/{tape/disk} | |
 |Get Current QoS Status   | GET /api/v1/qos-management/namespace/{path} | |
 |Update QoS for the specified Object   | POST /api/v1/qos-management/namespace/{path} | |
 
@@ -81,9 +81,6 @@ Content-Type: application/json
 | error  | String | "Internal Server Error" |
 
 
-
-
-
 #####  Example
 ```
 GET api/v1/qos-management/qos/file   HTTP/1.1
@@ -111,8 +108,6 @@ The following shows error response:
 
 
 ```
-
-
 
 
 ###  1.1. Get list of Quality of Services for directory objects.
@@ -421,6 +416,150 @@ Content-Type: application/json
 | status | String |  "500" |
 | error  | String | "internal Server Error" |
 
+### 2.2 GET  data describing a specific QoS for a directory  objects. 
+
+
+
+#####  Prerequisites
+
+The user must have granted access. ????
+
+
+
+##### HTTP request
+##### 
+
+```
+GET /api/v1/qos-management/qos/directory/{disk|tape}
+```
+#####  Request headers
+####  
+....
+
+
+#####  Response headers
+####  
+....
+
+###### Response Object
+######
+
+.....
+
+
+#####  Prerequisites
+
+The user must have granted access. ????
+
+#####  Example
+
+Get data for "DISK" QoS.
+ 
+```
+GET /api/v1/qos-management/qos/directory/disk HTTP/1.1
+```
+##### Response message body
+
+
+###### 
+#### 
+```
+
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "status" : "200",
+  "message" : "successful"
+  "BackendCapability" : 
+  {
+   "name" : "DISK",
+   "metadata" : {
+        "cdmi_data_redundancy_provided" : "1",
+        "cdmi_geographic_placement_provided": "DE",
+        "cdmi_latency_provided" : "100"
+        }
+   "transition" : [ "TAPE"]
+  }
+
+  ```
+
+#### 
+
+Get data for "TAPE" QoS.
+ 
+```
+GET /api/v1/qos-management/qos/directory/tape HTTP/1.1
+
+```
+
+##### Response message body
+
+  ```
+
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+  {
+    "status" : "200",
+    "message" : "successful"
+    "BackendCapability" : 
+    "name" : "TAPE",
+    "metadata" : {
+        "cdmi_data_redundancy_provided" : "1",
+        "cdmi_geographic_placement_provided": "DE",
+        "cdmi_latency_provided" : "600000"
+         }
+   "transition" : ["DISK"]
+  }
+  
+  ```
+
+
+
+
+##### Response status
+###
+|name|  |Description |
+|----------|:-------------|:------|
+| status | String |  "200" |
+| message  | String | "successful" |
+
+##### Error Response status 
+###
+
+
+* The user is not authorized to make this transition.
+
+|name| Value | Description|
+|----------|:-------------|:------|
+| status | String |  "401" |
+| error  | String | "Permission denied" |
+
+
+* The capabilities is not known or supported.
+
+
+|name| Value | Description|
+|----------|:-------------|:------|
+| status | String |  "400" |
+| error  | String | "Not supported" |
+
+
+* The path does not exist.
+
+
+|name| Value | Description|
+|----------|:-------------|:------|
+| status | String |  "404" |
+| error  | String | "Bad Request" |
+
+* Internal Server Error
+
+|name| Value | Description|
+|----------|:-------------|:------|
+| status | String |  "500" |
+| error  | String | "internal Server Error" |
 
 
 ###  Get Current Status 
