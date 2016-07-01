@@ -29,7 +29,7 @@ GET /avi/v1/namespace/{path}/?children=true
 GET /avi/v1/namespace/{path}/?locality=true
 
 ```
-* QueryParametrs
+* Query Parametrs
 
 | Name    |     Value     |  Description |
 |----------|:-------------|:------|
@@ -98,7 +98,7 @@ Content-Type: application/json
 
 
 
-##### Example
+##### Examples
 
 
 Here are examples of how to get the metadata of a folder.
@@ -244,109 +244,94 @@ The following shows successful response:
 
 
 
-
-
-### 1.3 Get metadata for a folder including children
-
-Query metadata for the specified folder's children.
+###  Move folder/file
 
 
 
+##### Prerequisites
 
-### Response
-
-
-If successful, this method returns Json object containing metadata of the folder/file.
-
-### Error response
+The user must have granted read access to the specified item.
 
 
-Please check [Error Responses] section for more details about how errors are returned.
-
-### Examples
-
-1. Query metadata of a folder
-
-curl -v  -u admin:dickerelch   http://localhost:3880/api/v1/namespace/public/
-
-Response
+##### HTTP request
 
 ```
 
-< HTTP/1.1 200 OK
-< Date: Mon, 27 Jun 2016 13:24:38 GMT
-* Server dCache/2.17.0-SNAPSHOT is not blacklisted
-< Server: dCache/2.17.0-SNAPSHOT
-< Content-Type: application/json
-< Access-Control-Allow-Origin: *
-< Access-Control-Allow-Methods: GET, POST, DELETE, PUT
-< Access-Control-Allow-Headers: Content-Type, Authorization
-< Vary: Accept-Encoding
-< Content-Length: 101
-< 
-{
-  "mtime" : 1466677540191,
-  "fileType" : "DIR",
-  "creationTime" : 1466677540191,
-  "size" : 512
-}
+GET /avi/v1/namespace/{path}/
+GET /avi/v1/namespace/{path}/?children=true
+GET /avi/v1/namespace/{path}/?locality=true
 
 ```
+* Query Parametrs
 
-### Example: Query metadata of a file
-```
+| Name    |     Value     |  Description |
+|----------|:-------------|:------|
+| children | boolean | When set to true supplies the contents of the folder. Set to false by default. |
+| locality | boolean | When set to true returns locality of file (ONLINE/NEARLINE/ONlINE + NEARLINE). |
 
-curl -v  -u admin:dickerelch   http://localhost:3880/api/v1/namespace/public/testFile1
-```
-```
-< HTTP/1.1 200 OK
-< Date: Mon, 27 Jun 2016 14:41:17 GMT
-* Server dCache/2.17.0-SNAPSHOT is not blacklisted
-< Server: dCache/2.17.0-SNAPSHOT
-< Content-Type: application/json
-< Access-Control-Allow-Origin: *
-< Access-Control-Allow-Methods: GET, POST, DELETE, PUT
-< Access-Control-Allow-Headers: Content-Type, Authorization
-< Vary: Accept-Encoding
-< Content-Length: 105
-< 
-{
-  "mtime" : 1467036980970,
-  "fileType" : "REGULAR",
-  "creationTime" : 1467036965593,
-  "size" : 378
-}
-```
- 
- ### Example  List the children of a folder
 
-curl -v  -u admin:dickerelch   http://localhost:3880/api/v1/namespace/public/\?children\=true
- 
+#####  Request headers
+####  
+....
 
 
 
+#####  Response headers
+####  
 
 ```
-< HTTP/1.1 200 OK
-< Date: Mon, 27 Jun 2016 14:43:39 GMT
-* Server dCache/2.17.0-SNAPSHOT is not blacklisted
-< Server: dCache/2.17.0-SNAPSHOT
-< Content-Type: application/json
-< Access-Control-Allow-Origin: *
-< Access-Control-Allow-Methods: GET, POST, DELETE, PUT
-< Access-Control-Allow-Headers: Content-Type, Authorization
-< Vary: Accept-Encoding
-< Content-Length: 136
-< 
-{
-  "fileLocality" : "NEARLINE",
-  "mtime" : 1467036980970,
-  "fileType" : "REGULAR",
-  "creationTime" : 1467036965593,
-  "size" : 378
-* Connection #0 to host localhost left intact
-}
+HTTP/1.1 200 OK
+Content-Type: application/json
+
 ```
+#####  Response message body
+#### 
+
+|name| Value |Description | Requirement |
+|----------|:-------------|:------|:------|
+| mtime  | String | Item modification |Optional|
+| fileType  | String | Item's type |Optional|
+| creationTime  | String | Item creation |Optional|
+| size  | String | Item size|Optional|
+
+
+#####  Error Response 
+###
+
+
+* The user is not authorized 
+
+|name| Value | Description|
+|----------|:-------------|:------|
+| status | String |  "401" |
+| error  | String | "Permission denied" |
+
+
+* Syntax error in the path
+
+|name| Value | Description|
+|----------|:-------------|:------|
+| status | String |  "400" |
+| error  | String | "Bad request" |
+
+* The item does not exist
+
+
+|name| Value | Description|
+|----------|:-------------|:------|
+| status | String |  "404" |
+| error  | String | "Not Found" |
+
+* Internal Server Error
+
+|name| Value | Description|
+|----------|:-------------|:------|
+| status | String |  "500" |
+| error  | String | "internal Server Error" |
+
+
+
+##### Example
 
 
 # Move
