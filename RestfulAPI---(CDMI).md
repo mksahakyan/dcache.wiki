@@ -11,8 +11,10 @@
 
 Status: Implemented, Test, Production
 
-###  1. Get list of Quality of Services (qos).
-Get the  list of available qos  corresponding to some specific quality of services supported by dCache back-end.
+
+
+###  1. Get list of Quality of Services (qos) for a file.
+Get the  list of available qos for a file corresponding to some specific quality of services supported by dCache back-end.
  For example, storage requirements such as flexible allocation of disk or tape storage space.
 
 #####  Prerequisites
@@ -44,7 +46,108 @@ Content-Type: application/json
 |----------|:-------------|:------|:------|
 | status | String |  "200" | Mandatory |
 | message  | String | "successful" |Mandatory|
-| name  | String | List of available capabilities|Optional|
+| name  | String | List of available qos.|Optional|
+
+
+
+#####   Response status
+###
+
+|name| Value | Description|
+|----------|:-------------|:------|
+| status | String |  "200" |
+| error  | String | "successful" |
+
+#####  Error Response 
+###
+
+
+* The user is not authorized 
+
+|name| Value | Description|
+|----------|:-------------|:------|
+| status | String |  "401" |
+| error  | String | "Permission denied" |
+
+
+* Internal Server Error
+
+|name| Value | Description|
+|----------|:-------------|:------|
+| status | String |  "500" |
+| error  | String | "Internal Server Error" |
+
+
+
+
+
+#####  Example
+```
+GET api/v1/qos-management/qos/file   HTTP/1.1
+```
+The following shows successful response:
+```
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+
+{
+   "status" : "200",
+   "message" : "successful",
+   "name" : ["DISK", "TAPE", "DISK + TAPE"]
+}
+```
+
+The following shows error response:
+
+```
+{
+   "status" : "401",
+   "error"  : "Permission denied"
+}
+
+
+```
+
+
+
+
+###  1.1. Get list of Quality of Services for directory
+
+Get the  list of available qos  for  a directory  object corresponding to some specific quality of services supported by dCache back-end.
+ 
+Currently two qos are supported: disk or tape storage space.
+
+#####  Prerequisites
+
+...
+
+#####  HTTP request
+####  
+
+```
+GET /api/v1/qos-management/qos/directory
+```
+#####  Request headers
+####  
+....
+
+
+#####  Response headers
+####  
+
+```
+Content-Type: application/json
+```
+
+#####  Response message body
+#### 
+
+|name| Value |Description | Requirement |
+|----------|:-------------|:------|:------|
+| status | String |  "200" | Mandatory |
+| message  | String | "successful" |Mandatory|
+| name  | String | List of available qos|Optional|
 
 
 
@@ -92,7 +195,7 @@ Content-Type: application/json
 {
    "status" : "200",
    "message" : "successful",
-   "name" : ["DISK", "TAPE", "DISK + TAPE"]
+   "name" : ["DISK", "TAPE"]
 }
 ```
 
@@ -106,6 +209,7 @@ The following shows error response:
 
 
 ```
+
 
 ### 2. GET data for specific qos. 
 ###
