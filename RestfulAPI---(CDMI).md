@@ -253,7 +253,7 @@ GET /api/v1/qos-management/qos/file/{disk|tape|disk+tape}
 |BackendCapability| Type |Description | Requirement|
 |----------|:-------------|:------|:------|
 | name | String |  The name of a qos. For example storage requirements such as flexible allocation of DISK or TAPE, or both DISK + TAPE storage space. |Optional |
-.| metadata |JSON Object | Data describing specific qos, please see CDMI specification for more details.| ???|
+| metadata |JSON Object | Data describing specific qos, please see CDMI specification for more details.| ???|
 | transition | Array | Indicates possible transition status, for example,  user  might want to change the  qos for  the stored  objects.   | Optional|
 
 
