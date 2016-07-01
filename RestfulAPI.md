@@ -351,7 +351,7 @@ POST /api/vi/fm/ HTTP/1.1
  -H "Accept: application/json"
  -H "Content-Type: application/json" 
 ```
-
+Request body
 ```
 {
 "parent": '/replica',
@@ -360,6 +360,28 @@ POST /api/vi/fm/ HTTP/1.1
 
 ```
 
+The following shows successful response:
+
+
+```
+
+< HTTP/1.1 200 OK
+< Date: Mon, 27 Jun 2016 13:24:38 GMT
+* Server dCache/2.17.0-SNAPSHOT is not blacklisted
+< Server: dCache/2.17.0-SNAPSHOT
+< Content-Type: application/json
+< Access-Control-Allow-Origin: *
+< Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+< Access-Control-Allow-Headers: Content-Type, Authorization
+< Vary: Accept-Encoding
+< Content-Length: 101
+< 
+{
+  "status" : "200",
+  "message" : "Moved successfully",
+  
+}
+```
 
 
 
