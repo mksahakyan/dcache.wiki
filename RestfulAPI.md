@@ -1,11 +1,11 @@
 
 | Common task    |      HTTP method (by path)      |  Status |
 |----------|:-------------|:------:|
-| Get metadata for a folder | GET /avi/v1/namespace/{path} | Implemented|
-| Get metadata for a folder including  children | GET /avi/v1/namespace/{path}/?children=true | Implemented|
-| Query locality of a file | GET /avi/v1/namespace/{path}/?locality=true | Implemented|
-| Move  files/folder | POST /avi/v1/filemanipulation/{path} | Implemented|
-| Create a folder | POST /api/v1/namespace/{parent-path}/ | - |
+| Get metadata for a folder | GET /api/v1/namespace/{path} | Implemented|
+| Get metadata for a folder including  children | GET /api/v1/namespace/{path}/?children=true | Implemented|
+| Query locality of a file | GET /api/v1/namespace/{path}/?locality=true | Implemented|
+| Move  files/folder | POST /api/v1/fm/{path} | Implemented|
+| Create a folder | POST /api/v1/fm/{parent-path}/ | - |
 
 Status: Implemented, Test, Production
 
