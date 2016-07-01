@@ -4,7 +4,7 @@
 |----------|:-------------|:------:|
 |Get list of Quality of Services for a file | GET /api/v1/qos-management/qos/file | |
 |Get list of Quality of Services for a directory | GET /api/v1/qos-management /qos/directory | |
-|Get  of  Quality of Service for a file |  GET /api/v1/qos-management/qos/file/{disk/tape/disk+tape} | |
+|Get  dataof  Quality of Service for a file |  GET /api/v1/qos-management/qos/file/{disk/tape/disk+tape} | |
 |Get  of  Quality of Service for a directory |  GET /api/v1/qos-management/qos/dir/{TAPE/DISK} | |
 |Get Current qos Status   | GET /api/v1/qos-management/namespace/{path} | |
 |Update qos for the specified Object   | POST /api/v1/qos-management/namespace/{path} | |
@@ -210,11 +210,11 @@ The following shows error response:
 ```
 
 
-### 2. GET data for specific qos for files. 
-###
+### 2. GET data for the specified QoS for file  objects. 
 
-All QoS objects for file objects  should specify following attributes. 
-A QoS is described by metadata.
+
+All QoS objects for file objects should specify  attributes. 
+.
 
 
 #####  Prerequisites
