@@ -4,7 +4,7 @@
 |----------|:-------------|:------:|
 |Get list of Quality of Services for a file | GET /api/v1/qos-management/qos/file | |
 |Get list of Quality of Services for a directory | GET /api/v1/qos-management /qos/dir | |
-|Get  of  Quality of Service for a file |  GET /api/v1/qos-management/qos/file/{DISK/TAPE/DISK+TAPE} | |
+|Get  of  Quality of Service for a file |  GET /api/v1/qos-management/qos/file/{disk/tape/disk+tape} | |
 |Get  of  Quality of Service for a directory |  GET /api/v1/qos-management/qos/dir/{TAPE/DISK} | |
 |Get Current qos Status   | GET /api/v1/qos-management/namespace/{path} | |
 |Update qos for the specified Object   | POST /api/v1/qos-management/namespace/{path} | |
@@ -12,7 +12,8 @@
 Status: Implemented, Test, Production
 
 ###  1. Get list of Quality of Services (qos).
-Get the  list of available qos  corresponding to some specific quality of services supported by dCache back-end. For example, storage requirements such as flexible allocation of disk or tape storage space.
+Get the  list of available qos  corresponding to some specific quality of services supported by dCache back-end.
+ For example, storage requirements such as flexible allocation of disk or tape storage space.
 
 #####  Prerequisites
 
@@ -31,14 +32,17 @@ GET /api/v1/qos-management/qos/
 
 #####  Response headers
 ####  
-....
+
+```
+Content-Type: application/json
+```
 
 #####  Response message body
 #### 
 
 |name| Value |Description | Requirement |
 |----------|:-------------|:------|:------|
-| status | String |  "200" |Mandatory |
+| status | String |  "200" | Mandatory |
 | message  | String | "successful" |Mandatory|
 | name  | String | List of available capabilities|Optional|
 
@@ -69,7 +73,7 @@ GET /api/v1/qos-management/qos/
 |name| Value | Description|
 |----------|:-------------|:------|
 | status | String |  "500" |
-| error  | String | "internal Server Error" |
+| error  | String | "Internal Server Error" |
 
 
 
@@ -120,7 +124,7 @@ The user must have granted access. ????
 ##### 
 
 ```
-GET /api/v1/qos-management/qos/{DISK|TAPE|DISK+TAPE}
+GET /api/v1/qos-management/qos/{disk|tape|disk+tape}
 ```
 #####  Request headers
 ####  
@@ -136,7 +140,7 @@ GET /api/v1/qos-management/qos/{DISK|TAPE|DISK+TAPE}
 |Name | Type |Description | Requirement|
 |----------|:-------------|:------|:------|
 | status | String |  HTTP exception number, for example"200" OK | Mandatory  |
-| message | String |  Text describing weather the call was successful  | Optional |
+| message | String |  Text describing whether   the call was successful  or not | Optional |
 | error | String |  Text describing the reason of exception or error  | Optional |
 | BackendCapability |JSON Object | Data describing specific qos.|Optional |
 
@@ -145,9 +149,9 @@ GET /api/v1/qos-management/qos/{DISK|TAPE|DISK+TAPE}
 
 |BackendCapability| Type |Description | Requirement|
 |----------|:-------------|:------|:------|
-| name | String |  This structure describes the name of a capability. For example storage requirements such as flexible allocation of DISK or TAPE, or both DISK + TAPE storage space. |Optional |
-| metadata |JSON Object | Data describing specific qos, for example latency, bandwidth etc.| ???|
-| targets | Array | Indicates possible transition status, for example object stored on TAPE could be stored as well on the DISK.   | Optional|
+| name | String |  The name of a qos. For example storage requirements such as flexible allocation of DISK or TAPE, or both DISK + TAPE storage space. |Optional |
+| metadata |JSON Object | Data describing specific qos, please see CDMI specification for more details (https://docs.google.com/document/d/1ovUl8G1SyyAX_pBaiEu7Yu34Vxnc3-sjvPuXIu6E1MM/edit#heading=h.ol78x7m3e19g).| ???|
+| transition | Array | Indicates possible transition status, for example,  user  might want to change the  qos for  the stored  objects.   | Optional|
 
 
 ###### Provided values of  metadata items.
@@ -155,9 +159,9 @@ GET /api/v1/qos-management/qos/{DISK|TAPE|DISK+TAPE}
 
 |metadata | Type |Description |Requirement|
 |----------|:-------------|:------|:------|
-| latency | String | Contains the provided maximum time to first byte (in milliseconds) | Optional|
-| bandwidth |String |The maximum amount of data that can travel through a 'channel'|Optional |
-
+| cdmi_data_redundancy_provided | String | The number of copies.| Optional|
+| cdmi_geographic_placement |String |Geolocation |Optional |
+| cdmi_latency_provided |String |Maximum time to first byte in milliseconds |Optional |
 
 
 
@@ -170,7 +174,7 @@ The user must have granted access. ????
 Get data for qos "DISK".
  
 ```
-GET /api/v1/qos-management/qos/DISK HTTP/1.1
+GET /api/v1/qos-management/qos/disk HTTP/1.1
 ```
 ##### Response message body
 
@@ -189,10 +193,11 @@ Content-Type: application/json
   {
    "name" : "DISK",
    "metadata" : {
-        "latency" : "30",
-        "bandwidth": "70"
+        "cdmi_data_redundancy_provided" : "1",
+        "cdmi_geographic_placement": "DE",
+        "cdmi_latency_provided" : "100"
         }
-   "targets" : [ ]
+   "transition" : [ ]
   }
 
   ```
@@ -202,7 +207,7 @@ Content-Type: application/json
 Get data for "TAPE" qos.
  
 ```
-GET /api/v1/qos-management/qos/TAPE HTTP/1.1
+GET /api/v1/qos-management/qos/tape HTTP/1.1
 
 ```
 
@@ -219,10 +224,11 @@ Content-Type: application/json
     "BackendCapability" : 
     "name" : "TAPE",
     "metadata" : {
-        "latency" : "30",
-        "bandwidth": "70"
+        "cdmi_data_redundancy_provided" : "1",
+        "cdmi_geographic_placement": "DE",
+        "cdmi_latency_provided" : "600000"
          }
-   "targets" : ["DISK + TAPE"]
+   "transition" : ["DISK + TAPE"]
   }
   
   ```
@@ -235,7 +241,7 @@ Content-Type: application/json
 Get data for qos "DISK + TAPE".
  
 ```
-GET /api/v1/qos-management/qos/DISK+TAPE  HTTP/1.1
+GET /api/v1/qos-management/qos/disk+tape  HTTP/1.1
 ```
 
 ##### Response message body
@@ -251,10 +257,11 @@ Content-Type: application/json
     "BackendCapability" : {
             "name" : "DISK + TAPE",
             "metadata" : {
-                "latency" : "30",
-                "bandwidth": "70"
-            }
-            "targets" : ["TAPE"]
+                "cdmi_data_redundancy_provided" : "2",
+                "cdmi_geographic_placement": "DE",
+                "cdmi_latency_provided" : "100"
+                 }
+            "transition" : ["TAPE"]
             }
   
 }
