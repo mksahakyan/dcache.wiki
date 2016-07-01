@@ -183,7 +183,7 @@ Content-Type: application/json
 
 #####  Example
 ```
-GET api/v1/qos-management/qos/file   HTTP/1.1
+GET api/v1/qos-management/qos/directory   HTTP/1.1
 ```
 The following shows successful response:
 ```
@@ -194,7 +194,7 @@ Content-Type: application/json
 {
    "status" : "200",
    "message" : "successful",
-   "name" : ["DISK", "TAPE", "DISK + TAPE"]
+   "name" : ["DISK", "TAPE"]
 }
 ```
 
