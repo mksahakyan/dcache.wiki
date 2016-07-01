@@ -257,24 +257,46 @@ The user must have granted read access to the specified item.
 
 ```
 
-GET /avi/v1/namespace/{path}/
-GET /avi/v1/namespace/{path}/?children=true
-GET /avi/v1/namespace/{path}/?locality=true
+POST api/v1/namespace/fm/{source-path}
 
 ```
-* Query Parametrs
 
-| Name    |     Value     |  Description |
-|----------|:-------------|:------|
-| children | boolean | When set to true supplies the contents of the folder. Set to false by default. |
-| locality | boolean | When set to true returns locality of file (ONLINE/NEARLINE/ONlINE + NEARLINE). |
+
+Example:
+     *                     curl -u admin:dickerelch -H "Accept: application/json" -H "Content-Type: application/json" -X POST
+     *                     http://localhost:2880/api/v1/namespace/fm/public/test-File1
+     *                     --data  "{"parent": '/replica', "name": ''}"
+     *                     <p>
+     *                     curl -u admin:dickerelch -H "Accept: application/json" -H "Content-Type: application/json" -X POST
+     *                     http://localhost:2880/api/v1/namespace/fm/public/test-File1
+     *                     --data  "{"parent": '/replica', "name": 'newNAme'}"
+
 
 
 #####  Request headers
-####  
-....
+#### 
+ 
+```
+
+-H "Accept: application/json" 
+-H "Content-Type: application/json"
+```
+#####  Request body
+```
+{
+"parent": '/replica',
+ "name": ''
+}
+
+```
 
 
+where 
+
+| Name    |     Value     |  Description |Requirement |
+|----------|:-------------|:------|:------|
+| parent | String | Destination folder where the file/folder will be moved | Mandatory |
+| name | String |  User can give a new name to the moved file | Optional|
 
 #####  Response headers
 ####  
@@ -289,10 +311,9 @@ Content-Type: application/json
 
 |name| Value |Description | Requirement |
 |----------|:-------------|:------|:------|
-| mtime  | String | Item modification |Optional|
-| fileType  | String | Item's type |Optional|
-| creationTime  | String | Item creation |Optional|
-| size  | String | Item size|Optional|
+| status  | String | "200" |Optional|
+| message  | String | Item's type |Optional|
+
 
 
 #####  Error Response 
