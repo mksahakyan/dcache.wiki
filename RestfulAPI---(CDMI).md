@@ -418,6 +418,17 @@ Content-Type: application/json
 
 ### 2.2 GET  data describing a specific QoS for a directory  objects. 
 
+The two currently available QoS for directories are described using the same attributes, with the only difference of the "transition" attribute.
+
+##### BackendCapability Object
+######
+
+|BackendCapability| Type |Description | Requirement|
+|----------|:-------------|:------|:------|
+| name | String |  The name of a qos. For example storage requirements such as flexible allocation of DISK or TAPE, or both DISK + TAPE storage space. |Optional |
+| metadata |JSON Object | Data describing specific qos, please see CDMI specification for more details.| ???|
+| transition | Array | Indicates possible transition status, for example,  user  might want to change the  QoS for  the stored  objects. Only transitions "Tape to Disk" and "Disk to Tape" are available   | Optional|
+   
 
 
 #####  Prerequisites
