@@ -115,7 +115,7 @@ The following shows error response:
 ###  1.1. Get list of Quality of Services for directory objects.
 
 Get the  list of available QoS  for a directory  object corresponding to some specific quality of services supported by dCache back-end.
- Currently two QoS are supported in dCache: disk or tape storage space.
+
 
 #####  Prerequisites
 
@@ -146,7 +146,7 @@ Content-Type: application/json
 |----------|:-------------|:------|:------|
 | status | String |  "200" | Mandatory |
 | message  | String | "successful" |Mandatory|
-| name  | String | List of available qos|Optional|
+| name  | String | List of available QoS: "disk" or "tape" |Optional|
 
 
 
@@ -213,8 +213,8 @@ The following shows error response:
 ### 2. GET data for the specified QoS for file  objects. 
 
 
-All QoS objects for file objects should specify  attributes. 
-.
+All QoS objects for file objects are specified by "name",  "transition"  attributes. If present, the QoS objects should also contain data system metadata values which are described in the following sections.
+
 
 
 #####  Prerequisites
@@ -242,10 +242,10 @@ GET /api/v1/qos-management/qos/file/{disk|tape|disk+tape}
 
 |Name | Type |Description | Requirement|
 |----------|:-------------|:------|:------|
-| status | String |  HTTP exception number, for example"200" OK | Mandatory  |
-| message | String |  Text describing whether   the call was successful  or not | Optional |
-| error | String |  Text describing the reason of exception or error  | Optional |
-| BackendCapability |JSON Object | Data describing specific qos.|Optional |
+| status | String |  HTTP exception number, for example"200" OK. | Mandatory  |
+| message | String |  Text describing whether   the call was successful  or not. | Optional |
+| error | String |  Text describing the reason of exception or error.  | Optional |
+| BackendCapability |JSON Object | Data describing specific QoS.|Optional |
 
 ###### BackendCapability Object
 ######
