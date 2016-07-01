@@ -136,7 +136,7 @@ Here are examples of how to get the metadata of a file.
 
 ```
 
-1.1. GET /api/vi/namespace/public/myFile/ HTTP/1.1
+1.1 GET /api/vi/namespace/public/myFile/ HTTP/1.1
 
 ```
 The following shows successful response:
@@ -208,6 +208,38 @@ The following shows successful response:
 }
 
 
+```
+
+
+Here are examples of how to query locality of a file.
+
+```
+
+1.2 GET /api/vi/namespace/public/myFile/?locality=true HTTP/1.1
+
+```
+The following shows successful response:
+
+```
+< HTTP/1.1 200 OK
+< Date: Fri, 01 Jul 2016 09:22:28 GMT
+* Server dCache/2.17.0-SNAPSHOT is not blacklisted
+< Server: dCache/2.17.0-SNAPSHOT
+< Content-Type: application/json
+< Access-Control-Allow-Origin: *
+< Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+< Access-Control-Allow-Headers: Content-Type, Authorization
+< Vary: Accept-Encoding
+< Content-Length: 136
+< 
+{
+  "fileLocality" : "NEARLINE",
+  "mtime" : 1467036980970,
+  "fileType" : "REGULAR",
+  "creationTime" : 1467036965593,
+  "size" : 378
+* Connection #0 to host localhost left intact
+}%   
 ```
 
 
