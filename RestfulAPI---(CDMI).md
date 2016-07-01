@@ -643,7 +643,7 @@ Content-Type: application/json
 | error  | String | "Permission denied" |
 
 
-* The specified capabilities is not known/supported
+* The specified QoS is not known/supported
 
 
 |name| Value | Description|
@@ -739,7 +739,7 @@ List of possible transition states are given in the following table.
 | error  | String | "Permission denied" |
 
 
-* The qos is not known/supported
+* The specified QoS is not known/supported
 
 
 |name| Value | Description|
