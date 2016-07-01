@@ -1,11 +1,11 @@
 
 | Common task    |      HTTP method (by path)      |  Status |
 |----------|:-------------|:------:|
-|1 Get metadata for a folder | GET /avi/v1/namespace/{path} | Implemented|
-|1.2 Get metadata for a folder including  children | GET /avi/v1/namespace/{path}/?children=true | Implemented|
-|1.3 Query locality of a file | GET /avi/v1/namespace/{path}/?locality=true | Implemented|
-|2. Move  files/folder | POST /avi/v1/filemanipulation/{path} | Implemented|
-|3. Create a folder | POST /api/v1/namespace/{parent-path}/ | - |
+| Get metadata for a folder | GET /avi/v1/namespace/{path} | Implemented|
+| Get metadata for a folder including  children | GET /avi/v1/namespace/{path}/?children=true | Implemented|
+| Query locality of a file | GET /avi/v1/namespace/{path}/?locality=true | Implemented|
+| Move  files/folder | POST /avi/v1/filemanipulation/{path} | Implemented|
+| Create a folder | POST /api/v1/namespace/{parent-path}/ | - |
 
 Status: Implemented, Test, Production
 
@@ -56,10 +56,10 @@ Content-Type: application/json
 
 |name| Value |Description | Requirement |
 |----------|:-------------|:------|:------|
-| mtime  | String | Object modification |Optional|
-| fileType  | String | object's type |Optional|
-| creationTime  | String | Object creation |Optional|
-| size  | String | Object size|Optional|
+| mtime  | String | Item modification |Optional|
+| fileType  | String | Item's type |Optional|
+| creationTime  | String | Item creation |Optional|
+| size  | String | Item size|Optional|
 
 
 #####  Error Response 
@@ -101,7 +101,7 @@ Content-Type: application/json
 ##### Example
 
 
-Here are examples of how to get the metadata of a folder/file.
+Here are examples of how to get the metadata of a folder.
 
 ```
 
@@ -132,7 +132,86 @@ The following shows successful response:
 ```
 
 
-### 1.2 Get metadata for a folder including children
+Here are examples of how to get the metadata of a file.
+
+```
+
+1.1. GET /api/vi/namespace/public/myFile HTTP/1.1
+
+```
+The following shows successful response:
+
+```
+< HTTP/1.1 200 OK
+< Date: Mon, 27 Jun 2016 13:24:38 GMT
+* Server dCache/2.17.0-SNAPSHOT is not blacklisted
+< Server: dCache/2.17.0-SNAPSHOT
+< Content-Type: application/json
+< Access-Control-Allow-Origin: *
+< Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+< Access-Control-Allow-Headers: Content-Type, Authorization
+< Vary: Accept-Encoding
+< Content-Length: 101
+< 
+{
+  "mtime" : 1466677540191,
+  "fileType" : "REGULAR",
+  "creationTime" : 1466677540191,
+  "size" : 512
+}
+
+```
+
+
+Here are examples of how to get the metadata of a folder including its children.
+
+```
+
+1.2 GET /api/vi/namespace/public/?children=true HTTP/1.1
+
+```
+The following shows successful response:
+
+```
+< HTTP/1.1 200 OK
+< Date: Mon, 27 Jun 2016 13:24:38 GMT
+* Server dCache/2.17.0-SNAPSHOT is not blacklisted
+< Server: dCache/2.17.0-SNAPSHOT
+< Content-Type: application/json
+< Access-Control-Allow-Origin: *
+< Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+< Access-Control-Allow-Headers: Content-Type, Authorization
+< Vary: Accept-Encoding
+< Content-Length: 101
+< 
+{
+  "children" : [ {
+    "fileName" : "myFile1",
+    "isUploading" : false,
+    "mtime" : 1467036980970,
+    "fileType" : "REGULAR",
+    "creationTime" : 1467036965593,
+    "size" : 378
+  }, {
+    "fileName" : "myFile2",
+    "isUploading" : false,
+    "mtime" : 1467036982178,
+    "fileType" : "REGULAR",
+    "creationTime" : 1467036982096,
+    "size" : 378
+  }
+]
+}
+
+
+```
+
+
+
+
+
+
+### 1.3 Get metadata for a folder including children
 
 Query metadata for the specified folder's children.
 
