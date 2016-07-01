@@ -392,7 +392,7 @@ Content-Type: application/json
 | error  | String | "Permission denied" |
 
 
-* The capabilities is not known or supported.
+* The QoS is not known or supported.
 
 
 |name| Value | Description|
@@ -548,7 +548,7 @@ Content-Type: application/json
 | error  | String | "Permission denied" |
 
 
-* The capabilities is not known or supported.
+* The QoS is not known or supported.
 
 
 |name| Value | Description|
@@ -678,7 +678,7 @@ Content-Type: application/json
 
 ###
 
- Starts a  object transition to the specified capabilities. ????
+ Starts a  object transition to the specified QoS. ????
   
 #####  Prerequisites
 
