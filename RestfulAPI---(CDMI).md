@@ -2,8 +2,8 @@
 
 | Common task    |      HTTP method (by path)      |  Status |
 |----------|:-------------|:------:|
-|Get list of Quality of Services (QoS) for a file | GET /api/v1/qos-management/qos/file | |
-|Get list of QoS for a directory | GET /api/v1/qos-management /qos/directory | |
+|Get the list of Quality of Services (QoS) for a file | GET /api/v1/qos-management/qos/file | |
+|Get the list of QoS for a directory | GET /api/v1/qos-management /qos/directory | |
 |Get data describing a specific QoS for a file |  GET /api/v1/qos-management/qos/file/{disk/tape/disk+tape} | |
 |Get data describing a specific QoS for a directory |  GET /api/v1/qos-management/qos/dir/{tape/disk} | |
 |Get Current QoS Status   | GET /api/v1/qos-management/namespace/{path} | |
