@@ -37,7 +37,7 @@ GET /api/v1/qos-management/qos/file
 
 ```
 Content-Type: application/json
-```
+```qos
 
 #####  Response message body
 #### 
@@ -451,7 +451,6 @@ Response body returns JSON object described by the following structures.
 |----------|:-------------|:------|:------|
 | status | String |  "200" |Mandatory |
 | message  | String | "successful" |Mandatory|
-| status  | String | |Mandatory --???|
 
 ##### Example 
 
