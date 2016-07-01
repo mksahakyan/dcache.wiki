@@ -13,8 +13,8 @@ Status: Implemented, Test, Production
 
 
 
-###  1. Get list of Quality of Services (QoS) for a file.
-Get the  list of available QoS for a file corresponding to some specific quality of services supported by dCache back-end.
+###  1. Get list of Quality of Services (QoS) for file objects.
+Get the  list of available QoS for a file objects corresponding to some specific quality of services supported by dCache back-end.
  For example, storage requirements such as flexible allocation of disk or tape storage space.
 
 #####  Prerequisites
@@ -112,7 +112,7 @@ The following shows error response:
 
 
 
-###  1.1. Get list of Quality of Services for directory
+###  1.1. Get list of Quality of Services for directory objects.
 
 Get the  list of available QoS  for a directory  object corresponding to some specific quality of services supported by dCache back-end.
  Currently two QoS are supported in dCache: disk or tape storage space.
