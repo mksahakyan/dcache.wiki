@@ -622,7 +622,7 @@ Content-Type: application/json
 {
 "status" : "200",
 "message" : "successful",
-"current_qos" : "TAPE"
+"currentQoS" : "TAPE"
 
 }
   
@@ -704,8 +704,8 @@ Content-Type: application/json
 #####  Request message body
 ```
 {
-"current_qos" : "DISK+TAPE"
-"target_qos" : "TAPE"
+"currentQoS" : "DISK+TAPE"
+"targetQoS" : "TAPE"
 }
 ```
 
