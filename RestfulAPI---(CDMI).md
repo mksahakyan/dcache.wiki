@@ -397,7 +397,7 @@ Content-Type: application/json
 
 |name| Value | Description|
 |----------|:-------------|:------|
-| status | String |  "400" |
+| status | String |  "404" |
 | error  | String | "Not supported" |
 
 
@@ -553,7 +553,7 @@ Content-Type: application/json
 
 |name| Value | Description|
 |----------|:-------------|:------|
-| status | String |  "400" |
+| status | String |  "404" |
 | error  | String | "Not supported" |
 
 
@@ -648,7 +648,7 @@ Content-Type: application/json
 
 |name| Value | Description|
 |----------|:-------------|:------|
-| status | String |  "400" |
+| status | String |  "404" |
 | error  | String | "Not supported" |
 
 * The specific transition is not supported
@@ -744,7 +744,7 @@ List of possible transition states are given in the following table.
 
 |name| Value | Description|
 |----------|:-------------|:------|
-| status | String |  "400" |
+| status | String |  "404" |
 | error  | String | "Not supported" |
 
 * The specific transition is not supported
