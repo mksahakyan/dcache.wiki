@@ -627,6 +627,22 @@ Content-Type: application/json
 }
   
 ```
+When the QoS of a file is in transitional status the following response will be returned:
+
+``
+
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+"status" : "200",
+"message" : "successful",
+"qos" : "TAPE"
+"update" : "DISK+TAPE"
+
+}
+  
+```
 
 
 
@@ -672,6 +688,7 @@ Content-Type: application/json
 |----------|:-------------|:------|
 | status | String |  "500" |
 | error  | String | "internal Server Error" |
+
 
 
 ### Update CDMI Object 
