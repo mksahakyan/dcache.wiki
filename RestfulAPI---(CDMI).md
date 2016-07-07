@@ -704,8 +704,8 @@ Content-Type: application/json
 #####  Request message body
 ```
 {
-"currentQoS" : "DISK+TAPE"
-"targetQoS" : "TAPE"
+
+"update" : "TAPE"
 }
 ```
 
