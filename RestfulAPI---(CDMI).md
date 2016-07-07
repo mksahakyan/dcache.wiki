@@ -609,7 +609,7 @@ Response body returns JSON object described by the following structures.
 
  
 ```
-GET /api/v1/qos-management/qos/myFolder/myFile/  HTTP/1.1
+GET /api/v1/qos-management/qos/myFolder/myFile  HTTP/1.1
 ```
 
 The following shows successful response:
@@ -622,7 +622,7 @@ Content-Type: application/json
 {
 "status" : "200",
 "message" : "successful",
-"currentQoS" : "TAPE"
+"qos" : "TAPE"
 
 }
   
