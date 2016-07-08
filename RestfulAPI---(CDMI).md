@@ -263,7 +263,7 @@ CDMI specification is provided here: https://docs.google.com/document/d/1ovUl8G1
 |metadata | Type |Description |Requirement|
 |----------|:-------------|:------|:------|
 | cdmi_data_redundancy_provided | String | The number of copies.| Optional|
-| cdmi_geographic_placement_provided |String |Geolocation |Optional |
+| cdmi_geographic_placement_provided |Array of Strings |Geolocation |Optional |
 | cdmi_latency_provided |String |Maximum time to first byte in milliseconds |Optional |
 
 
