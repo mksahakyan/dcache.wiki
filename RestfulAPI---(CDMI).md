@@ -243,12 +243,12 @@ GET /api/v1/qos-management/qos/file/{disk|tape|disk+tape}
 | status | String |  HTTP status code number  | Mandatory  |
 | message | String |  Text describing whether   the call was successful  or not. | Optional |
 | error | String |  Text describing the reason of exception or error.  | Optional |
-| BackendCapability |JSON Object | Data describing specific QoS.|Optional |
+| backendCapability |JSON Object | Data describing specific QoS.|Optional |
 
-###### BackendCapability Object
+###### backendCapability Object
 ######
 
-|BackendCapability| Type |Description | Requirement|
+|backendCapability| Type |Description | Requirement|
 |----------|:-------------|:------|:------|
 | name | String |  The name of a qos. For example storage requirements such as flexible allocation of DISK or TAPE, or both DISK + TAPE storage space. |Optional |
 | metadata |JSON Object | Data describing specific qos, please see CDMI specification for more details.| ???|
@@ -292,7 +292,7 @@ Content-Type: application/json
 {
   "status" : "200",
   "message" : "successful"
-  "BackendCapability" : 
+  "backendCapability" : 
   {
    "name" : "DISK",
    "metadata" : {
@@ -324,7 +324,7 @@ Content-Type: application/json
   {
     "status" : "200",
     "message" : "successful"
-    "BackendCapability" : 
+    "backendCapability" : 
     "name" : "TAPE",
     "metadata" : {
         "cdmi_data_redundancy_provided" : "1",
@@ -357,7 +357,7 @@ Content-Type: application/json
   {
     "status" : "200",
     "message" : "successful"
-    "BackendCapability" : {
+    "backendCapability" : {
             "name" : "DISK + TAPE",
             "metadata" : {
                 "cdmi_data_redundancy_provided" : "2",
@@ -420,10 +420,10 @@ Content-Type: application/json
 
 The two currently available QoS for directories are described using the same attributes, with the only difference of the "transition" attribute.
 
-##### BackendCapability Object
+##### backendCapability Object
 ######
 
-|BackendCapability| Type |Description | Requirement|
+|backendCapability| Type |Description | Requirement|
 |----------|:-------------|:------|:------|
 | name | String |  The name of a qos. For example storage requirements such as flexible allocation of DISK or TAPE, or both DISK + TAPE storage space. |Optional |
 | metadata |JSON Object | Data describing specific qos, please see CDMI specification for more details.| ???|
@@ -482,7 +482,7 @@ Content-Type: application/json
 {
   "status" : "200",
   "message" : "successful"
-  "BackendCapability" : 
+  "backendCapability" : 
   {
    "name" : "DISK",
    "metadata" : {
@@ -514,7 +514,7 @@ Content-Type: application/json
   {
     "status" : "200",
     "message" : "successful"
-    "BackendCapability" : 
+    "backendCapability" : 
     "name" : "TAPE",
     "metadata" : {
         "cdmi_data_redundancy_provided" : "1",
