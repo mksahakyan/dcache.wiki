@@ -2,12 +2,13 @@
 
 | Common task    |      HTTP method (by path)      |  Status |
 |----------|:-------------|:------:|
-|Get the list of Quality of Services (QoS) for a file | GET /api/v1/qos-management/qos/file | |
-|Get the list of QoS for a directory | GET /api/v1/qos-management /qos/directory | |
-|Get data describing a specific QoS for a file |  GET /api/v1/qos-management/qos/file/{disk/tape/disk+tape} | |
-|Get data describing a specific QoS for a directory |  GET /api/v1/qos-management/qos/dir/{tape/disk} | |
-|Get Current QoS Status   | GET /api/v1/qos-management/namespace/{path} | |
-|Update QoS for the specified Object   | POST /api/v1/qos-management/namespace/{path} | |
+|Get the list of Quality of Services (QoS) for a file | GET /api/v1/qos-management/qos/file | Test|
+|Get the list of QoS for a directory | GET /api/v1/qos-management /qos/directory |Test |
+|Get data describing a specific QoS for a file |  GET /api/v1/qos-management/qos/file/{disk/tape/disk+tape} |Test|
+|Get data describing a specific QoS for a directory |  GET /api/v1/qos-management/qos/dir/{tape/disk} |Test |
+|Get Current QoS Status for file   | GET /api/v1/qos-management/namespace/{path} |Test |
+|Update QoS for the specified Object   | POST /api/v1/qos-management/namespace/{path} |on RB |
+|Get Current QoS Status for directory  | GET /api/v1/qos-management/namespace/{path} | |
 
 Status: Implemented, Test, Production
 
